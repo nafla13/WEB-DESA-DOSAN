@@ -1,6 +1,6 @@
 @extends('public.layout')
 @section('title', 'Layanan Desa')
-@section('meta-desc', 'Layanan administrasi Desa Benayah: pengajuan surat keterangan, domisili, SKTM, dan lainnya.')
+@section('meta-desc', 'Layanan administrasi Desa Dosan: pengajuan surat keterangan, domisili, SKTM, dan lainnya.')
 
 @section('content')
 
@@ -15,7 +15,7 @@
         </nav>
         <h1 class="mb-1">Layanan Administrasi</h1>
         <p style="color:rgba(255,255,255,.75);margin:0;font-size:.92rem;">
-            Berbagai layanan desa yang dapat diakses oleh seluruh warga Benayah
+            Berbagai layanan desa yang dapat diakses oleh seluruh warga Dosan
         </p>
     </div>
 </div>
@@ -38,7 +38,7 @@
                      'desc' => 'Digunakan untuk pengajuan beasiswa, keringanan biaya pendidikan atau layanan kesehatan.',
                      'syarat' => ['KTP/KK asli', 'Surat permohonan', 'Foto 3x4 (2 lembar)']],
                     ['icon' => '🏠', 'nama' => 'Surat Keterangan Domisili',
-                     'desc' => 'Keterangan bahwa seseorang bertempat tinggal di wilayah Desa Benayah.',
+                     'desc' => 'Keterangan bahwa seseorang bertempat tinggal di wilayah Desa Dosan.',
                      'syarat' => ['KTP asli', 'Surat permohonan', 'KK asli']],
                     ['icon' => '📋', 'nama' => 'Surat Pengantar KTP/KK',
                      'desc' => 'Surat pengantar dari desa untuk pengurusan KTP atau Kartu Keluarga.',
@@ -47,7 +47,7 @@
                      'desc' => 'Keterangan bahwa pemohon berkelakuan baik selama berdomisili di desa.',
                      'syarat' => ['KTP asli', 'Surat permohonan', 'Foto 4x6 (2 lembar)']],
                     ['icon' => '💼', 'nama' => 'Surat Keterangan Usaha',
-                     'desc' => 'Keterangan bahwa pemohon menjalankan usaha di wilayah Desa Benayah.',
+                     'desc' => 'Keterangan bahwa pemohon menjalankan usaha di wilayah Desa Dosan.',
                      'syarat' => ['KTP asli', 'Surat permohonan', 'Bukti usaha']],
                     ['icon' => '🎓', 'nama' => 'Surat Keterangan Belum Bekerja',
                      'desc' => 'Keterangan bahwa pemohon belum memiliki pekerjaan tetap.',
@@ -150,7 +150,7 @@
                     <div>
                         <div style="font-weight:800;font-size:1rem;color:#1a2e1a;margin-bottom:.35rem;">Datang Langsung</div>
                         <div style="font-size:.83rem;color:#6b7280;line-height:1.6;">
-                            <div class="mb-1"><i class="bi bi-geo-alt text-success me-1"></i>Kantor Desa Benayah, Kec. Pusako</div>
+                            <div class="mb-1"><i class="bi bi-geo-alt text-success me-1"></i>Kantor Desa Dosan, Kec. Pusako</div>
                             <div class="mb-1"><i class="bi bi-clock text-success me-1"></i>Senin–Jumat, 08.00–15.00 WIB</div>
                             <div><i class="bi bi-telephone text-success me-1"></i>(0761) 123-456</div>
                         </div>

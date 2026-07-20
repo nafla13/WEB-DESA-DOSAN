@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistem Informasi Desa Benayah - Portal resmi Desa Benayah, Kecamatan Pusako, Kabupaten Siak">
-    <title>@yield('title', 'Beranda') — SID Benayah</title>
+    <meta name="description" content="Sistem Informasi Desa Dosan - Portal resmi Desa Dosan, Kecamatan Pusako, Kabupaten Siak">
+    <title>@yield('title', 'Beranda') — SID Dosan</title>
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -306,8 +306,8 @@
 
 <nav class="sidebar" id="sidebar">
     <div class="sidebar-brand">
-        <div class="logo-icon">🏛️</div>
-        <div class="village-name">Desa Benayah</div>
+        <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain; margin-bottom: 4px;">
+        <div class="village-name">Desa Dosan</div>
         <div class="village-sub">Kec. Pusako, Kab. Siak</div>
     </div>
 
@@ -488,7 +488,7 @@
     </main>
 
     <footer class="text-center py-3" style="font-size:.75rem; color:#9ca3af; border-top: 1px solid #e5e7eb;">
-        &copy; {{ date('Y') }} Sistem Informasi Desa Benayah &mdash; Kecamatan Pusako, Kabupaten Siak
+        &copy; {{ date('Y') }} Sistem Informasi Desa Dosan &mdash; Kecamatan Pusako, Kabupaten Siak
     </footer>
 </div>
 

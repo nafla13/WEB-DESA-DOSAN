@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="{{ $berita->excerpt }}">
-    <meta property="og:title" content="{{ $berita->judul }} — Desa Benayah">
+    <meta property="og:title" content="{{ $berita->judul }} — Desa Dosan">
     <meta property="og:description" content="{{ $berita->excerpt }}">
     @if($berita->thumbnail)
     <meta property="og:image" content="{{ $berita->thumbnail_url }}">
     @endif
-    <title>{{ $berita->judul }} — Desa Benayah</title>
+    <title>{{ $berita->judul }} — Desa Dosan</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -193,7 +193,7 @@
 {{-- Top Bar --}}
 <div class="top-bar d-none d-md-block">
     <div class="container d-flex justify-content-between">
-        <span><i class="bi bi-geo-alt-fill me-1"></i>Desa Benayah, Kecamatan Pusako, Kabupaten Siak, Riau</span>
+        <span><i class="bi bi-geo-alt-fill me-1"></i>Desa Dosan, Kecamatan Pusako, Kabupaten Siak, Riau</span>
         <span><i class="bi bi-clock me-1"></i>{{ now()->isoFormat('dddd, D MMMM YYYY') }}</span>
     </div>
 </div>
@@ -202,9 +202,9 @@
 <nav class="main-nav navbar navbar-expand-lg">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-3" href="{{ route('home') }}">
-            <div class="nav-brand-logo">🏛️</div>
+            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain;">
             <div>
-                <div class="brand-text">Desa Benayah</div>
+                <div class="brand-text">Desa Dosan</div>
                 <div class="brand-sub">Kec. Pusako · Kab. Siak</div>
             </div>
         </a>
@@ -339,8 +339,8 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-lg-4">
-                <h5><i class="bi bi-building me-2"></i>Desa Benayah</h5>
-                <p style="font-size:.875rem;">Portal resmi Pemerintah Desa Benayah, Kecamatan Pusako, Kabupaten Siak, Provinsi Riau.</p>
+                <h5><img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 28px; width: auto; object-fit: contain;" class="me-2">Desa Dosan</h5>
+                <p style="font-size:.875rem;">Portal resmi Pemerintah Desa Dosan, Kecamatan Pusako, Kabupaten Siak, Provinsi Riau.</p>
             </div>
             <div class="col-lg-4">
                 <h5>Navigasi Cepat</h5>
@@ -354,15 +354,15 @@
             <div class="col-lg-4">
                 <h5>Kontak</h5>
                 <ul style="list-style:none; padding:0; font-size:.875rem;">
-                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2" style="color:#a5d6a7;"></i>Desa Benayah, Kec. Pusako</li>
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2" style="color:#a5d6a7;"></i>Desa Dosan, Kec. Pusako</li>
                     <li class="mb-1"><i class="bi bi-telephone-fill me-2" style="color:#a5d6a7;"></i>(0761) 123-456</li>
-                    <li><i class="bi bi-envelope-fill me-2" style="color:#a5d6a7;"></i>desabenayah@siak.go.id</li>
+                    <li><i class="bi bi-envelope-fill me-2" style="color:#a5d6a7;"></i>desadosan@siak.go.id</li>
                 </ul>
             </div>
         </div>
     </div>
     <div class="footer-bottom">
-        &copy; {{ date('Y') }} Pemerintah Desa Benayah &mdash; Sistem Informasi Desa
+        &copy; {{ date('Y') }} Pemerintah Desa Dosan &mdash; Sistem Informasi Desa
     </div>
 </footer>
 

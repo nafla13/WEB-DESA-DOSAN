@@ -93,7 +93,7 @@
         <div class="form-card mt-3">
             <h6 class="fw-600 mb-2"><i class="bi bi-telephone me-2 text-primary"></i>Kontak Desa</h6>
             <p class="text-muted mb-0" style="font-size:.8rem; line-height:1.8;">
-                <strong>Kantor Desa Benayah</strong><br>
+                <strong>Kantor Desa Dosan</strong><br>
                 Kec. Pusako, Kab. Siak<br>
                 Senin–Jumat: 08.00–15.00 WIB
             </p>

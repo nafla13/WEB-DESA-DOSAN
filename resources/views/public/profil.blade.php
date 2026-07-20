@@ -1,6 +1,6 @@
 @extends('public.layout')
 @section('title', 'Profil Desa')
-@section('meta-desc', 'Profil lengkap Desa Benayah: sejarah, visi misi, struktur pemerintahan, dan data kependudukan.')
+@section('meta-desc', 'Profil lengkap Desa Dosan: sejarah, visi misi, struktur pemerintahan, dan data kependudukan.')
 
 @section('content')
 
@@ -13,9 +13,9 @@
                 <li class="breadcrumb-item active">Profil Desa</li>
             </ol>
         </nav>
-        <h1 class="mb-1">Profil Desa Benayah</h1>
+        <h1 class="mb-1">Profil Desa Dosan</h1>
         <p style="color:rgba(255,255,255,.75);margin:0;font-size:.92rem;">
-            Mengenal lebih dekat Desa Benayah, Kecamatan Pusako, Kabupaten Siak
+            Mengenal lebih dekat Desa Dosan, Kecamatan Pusako, Kabupaten Siak
         </p>
     </div>
 </div>
@@ -40,17 +40,16 @@
                             {!! nl2br(e($sejarah)) !!}
                         @else
                             <p>
-                                Desa Benayah merupakan salah satu desa yang berada di wilayah Kecamatan Pusako, Kabupaten Siak,
+                                Desa Dosan merupakan salah satu desa yang berada di wilayah Kecamatan Pusako, Kabupaten Siak,
                                 Provinsi Riau. Desa ini telah berdiri sejak puluhan tahun silam dan terus berkembang seiring
                                 dengan kemajuan daerah Kabupaten Siak.
                             </p>
                             <p>
-                                Nama "Benayah" berasal dari bahasa Melayu setempat yang memiliki makna mendalam bagi masyarakat
-                                sekitarnya. Desa ini dikelilingi oleh kekayaan alam yang melimpah, dengan sebagian besar
+                                Nama "Dosan" memiliki makna mendalam bagi masyarakat sekitarnya. Desa ini dikelilingi oleh kekayaan alam yang melimpah, dengan sebagian besar
                                 warganya bermata pencaharian di sektor perkebunan, pertanian, dan perikanan.
                             </p>
                             <p class="mb-0">
-                                Dengan semangat gotong royong yang kuat, Desa Benayah terus berbenah menuju desa yang mandiri,
+                                Dengan semangat gotong royong yang kuat, Desa Dosan terus berbenah menuju desa yang mandiri,
                                 maju, dan sejahtera demi terwujudnya kehidupan masyarakat yang lebih baik.
                             </p>
                         @endif
@@ -72,7 +71,7 @@
                             <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;
                                         color:#6b7280;margin-bottom:.4rem;">Visi</div>
                             <div style="font-size:.97rem;font-weight:700;color:#1b5e20;line-height:1.6;">
-                                {{ $visi ?: '"Terwujudnya Desa Benayah yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu"' }}
+                                {{ $visi ?: '"Terwujudnya Desa Dosan yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu"' }}
                             </div>
                         </div>
 
@@ -112,7 +111,7 @@
                          style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
                         <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
                                     border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">🏛️</div>
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Struktur Organisasi Pemerintah Kampung Benayah</h2>
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Struktur Organisasi Pemerintah Kampung Dosan</h2>
                     </div>
                     <div class="p-4">
 

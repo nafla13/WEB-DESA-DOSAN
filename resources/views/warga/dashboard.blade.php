@@ -28,7 +28,7 @@
                     <div class="text-white opacity-75" style="font-size:.85rem;">
                         <i class="bi bi-person-badge me-1"></i>NIK: {{ $warga->nik }}
                         &nbsp;·&nbsp;
-                        <i class="bi bi-geo-alt me-1"></i>{{ $warga->kartuKeluarga?->dusun ?? 'Desa Benayah' }}
+                        <i class="bi bi-geo-alt me-1"></i>{{ $warga->kartuKeluarga?->dusun ?? 'Desa Dosan' }}
                     </div>
                 @else
                     <div class="text-white opacity-75" style="font-size:.85rem;">
@@ -143,7 +143,7 @@
                 </div>
                 <div class="flex-grow-1">
                     <div class="fw-700" style="color:#1a2e1a;">Berita Desa</div>
-                    <small class="text-muted">Informasi terkini Desa Benayah</small>
+                    <small class="text-muted">Informasi terkini Desa Dosan</small>
                 </div>
                 <div style="width:32px;height:32px;background:#fef3c7;border-radius:50%;
                             display:flex;align-items:center;justify-content:center;flex-shrink:0;">
@@ -208,7 +208,7 @@
     </p>
     <div class="mt-3 p-3 rounded-3 d-inline-block"
          style="background:#fffbeb;border:1px solid #fed7aa;font-size:.82rem;color:#92400e;">
-        <i class="bi bi-telephone-fill me-1"></i>Kantor Desa Benayah: (0761) 123-456
+        <i class="bi bi-telephone-fill me-1"></i>Kantor Desa Dosan: (0761) 123-456
     </div>
 </div>
 @endif

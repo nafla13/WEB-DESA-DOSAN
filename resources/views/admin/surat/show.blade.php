@@ -43,7 +43,7 @@
 
 {{-- Print Header (hanya tampil saat print) --}}
 <div class="print-only text-center mb-4" style="border-bottom:2px solid #2e7d32;padding-bottom:1rem;">
-    <h3 style="color:#1b5e20;font-weight:800;">PEMERINTAH DESA BENAYAH</h3>
+    <h3 style="color:#1b5e20;font-weight:800;">PEMERINTAH DESA DOSAN</h3>
     <p style="margin:0;font-size:.9rem;">Kecamatan Pusako · Kabupaten Siak · Provinsi Riau</p>
     <h4 class="mt-3" style="text-transform:uppercase;letter-spacing:2px;">Surat Pengajuan: {{ $pengajuanSurat->jenis_surat }}</h4>
     <p style="color:#666;font-size:.85rem;">No. {{ str_pad($pengajuanSurat->id, 5, '0', STR_PAD_LEFT) }} / SID / {{ $pengajuanSurat->created_at->format('Y') }}</p>
@@ -142,7 +142,7 @@
                             <div class="fw-600" style="color:#111827;">
                                 {{ $warga->kartuKeluarga->alamat }},
                                 RT {{ $warga->kartuKeluarga->rt }}/RW {{ $warga->kartuKeluarga->rw }},
-                                Dusun {{ $warga->kartuKeluarga->dusun }}, Desa Benayah
+                                Dusun {{ $warga->kartuKeluarga->dusun }}, Desa Dosan
                             </div>
                         </div>
                     </div>

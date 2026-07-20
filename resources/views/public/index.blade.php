@@ -1,6 +1,6 @@
 @extends('public.layout')
 @section('title', 'Beranda')
-@section('meta-desc', 'Portal resmi Pemerintah Desa Benayah. Informasi desa, berita terkini, dan layanan administrasi warga.')
+@section('meta-desc', 'Portal resmi Pemerintah Desa Dosan. Informasi desa, berita terkini, dan layanan administrasi warga.')
 
 @section('content')
 
@@ -19,12 +19,12 @@
                 <div class="mb-3 d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill"
                      style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:.8rem;color:rgba(255,255,255,.85);">
                     <span style="width:7px;height:7px;background:#a5d6a7;border-radius:50%;"></span>
-                    Pemerintah Desa Benayah — Kec. Pusako, Kab. Siak
+                    Pemerintah Desa Dosan — Kec. Pusako, Kab. Siak
                 </div>
                 <h1 style="font-size:clamp(2rem,5vw,3.2rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:1rem;">
                     Portal Layanan<br>
                     <span style="color:#a5d6a7;">Digital Desa</span><br>
-                    Benayah
+                    Dosan
                 </h1>
                 <p style="color:rgba(255,255,255,.78);font-size:1.05rem;line-height:1.8;max-width:520px;margin-bottom:2rem;">
                     Akses informasi desa, ajukan surat keterangan, dan pantau berita terkini — semua dalam satu portal yang mudah digunakan.

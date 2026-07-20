@@ -120,7 +120,7 @@
             <div class="empty-state">
                 <div class="empty-state-icon"><i class="bi bi-newspaper"></i></div>
                 <h6>Belum Ada Berita</h6>
-                <p>Mulai tulis berita pertama untuk Desa Benayah.</p>
+                <p>Mulai tulis berita pertama untuk Desa Dosan.</p>
                 <a href="{{ route('admin.berita.create') }}" class="btn btn-primary-custom">
                     <i class="bi bi-plus-lg me-1"></i>Tulis Berita
                 </a>

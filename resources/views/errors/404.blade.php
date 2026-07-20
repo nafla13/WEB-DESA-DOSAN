@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 — Halaman Tidak Ditemukan | Desa Benayah</title>
+    <title>404 — Halaman Tidak Ditemukan | Desa Dosan</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <style>
@@ -108,7 +108,7 @@
 
     <div class="error-card">
         <div class="village-badge">
-            🏛️ Desa Benayah
+            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 32px; width: auto; object-fit: contain;" class="me-2"> Desa Dosan
         </div>
         <div class="error-icon">🗺️</div>
         <div class="error-number">404</div>
@@ -127,7 +127,7 @@
         </div>
         <div style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid #f0f4f0;
                     font-size:.75rem;color:#9ca3af;">
-            Kode Error: 404 &nbsp;·&nbsp; Sistem Informasi Desa Benayah
+            Kode Error: 404 &nbsp;·&nbsp; Sistem Informasi Desa Dosan
         </div>
     </div>
 </body>

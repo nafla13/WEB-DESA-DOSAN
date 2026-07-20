@@ -38,7 +38,7 @@
                     <div class="col-md-6">
                         <label class="form-label">Nama Desa <span class="text-danger">*</span></label>
                         <input type="text" name="nama_desa" class="form-control @error('nama_desa') is-invalid @enderror"
-                               value="{{ old('nama_desa', $setting['nama_desa']) }}" placeholder="Contoh: Desa Benayah">
+                               value="{{ old('nama_desa', $setting['nama_desa']) }}" placeholder="Contoh: Desa Dosan">
                         @error('nama_desa')<div class="invalid-feedback">{{ $message }}</div>@enderror
                     </div>
                     <div class="col-md-6">
@@ -72,17 +72,17 @@
                     <div class="col-md-4">
                         <label class="form-label">Email Resmi</label>
                         <input type="email" name="email" class="form-control"
-                               value="{{ old('email', $setting['email']) }}" placeholder="desa@benayah.id">
+                               value="{{ old('email', $setting['email']) }}" placeholder="desa@dosan.id">
                     </div>
                     <div class="col-12">
                         <label class="form-label">Website</label>
                         <input type="url" name="website" class="form-control"
-                               value="{{ old('website', $setting['website']) }}" placeholder="https://benayah.desa.id">
+                               value="{{ old('website', $setting['website']) }}" placeholder="https://dosan.desa.id">
                     </div>
                     <div class="col-12">
                         <label class="form-label">Alamat Kantor Desa</label>
                         <textarea name="alamat_kantor" class="form-control" rows="2"
-                                  placeholder="Jl. Utama No. 1, Desa Benayah...">{{ old('alamat_kantor', $setting['alamat_kantor']) }}</textarea>
+                                  placeholder="Jl. Utama No. 1, Desa Dosan...">{{ old('alamat_kantor', $setting['alamat_kantor']) }}</textarea>
                     </div>
                 </div>
             </div>

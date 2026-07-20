@@ -52,7 +52,7 @@
                     </div>
                     <div class="d-flex align-items-center gap-2 mb-1">
                         <i class="bi bi-geo-alt text-success"></i>
-                        <span>{{ $warga->kartuKeluarga?->dusun ?? 'Desa Benayah' }}</span>
+                        <span>{{ $warga->kartuKeluarga?->dusun ?? 'Desa Dosan' }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-2">
                         <i class="bi bi-cake text-success"></i>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="@yield('meta-desc', 'Portal resmi Pemerintah Desa Benayah, Kecamatan Pusako, Kabupaten Siak, Riau.')">
-    <title>@yield('title', 'Beranda') — Desa Benayah</title>
+    <meta name="description" content="@yield('meta-desc', 'Portal resmi Pemerintah Desa Dosan, Kecamatan Pusako, Kabupaten Siak, Riau.')">
+    <title>@yield('title', 'Beranda') — Desa Dosan</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -227,7 +227,7 @@
 <div class="pub-topbar d-none d-md-block">
     <div class="container d-flex justify-content-between align-items-center">
         <span>
-            <i class="bi bi-geo-alt-fill me-1"></i>Desa Benayah, Kec. Pusako, Kab. Siak, Riau
+            <i class="bi bi-geo-alt-fill me-1"></i>Desa Dosan, Kec. Pusako, Kab. Siak, Riau
         </span>
         <span>
             <a href="tel:+62761123456"><i class="bi bi-telephone me-1"></i>(0761) 123-456</a>
@@ -241,9 +241,9 @@
 <nav class="pub-nav navbar navbar-expand-lg" id="pubNav">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-3 text-decoration-none" href="{{ route('home') }}">
-            <div class="brand-logo">🏛️</div>
+            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 46px; width: auto; object-fit: contain;">
             <div>
-                <div class="brand-name">Desa Benayah</div>
+                <div class="brand-name">Desa Dosan</div>
                 <div class="brand-sub">Kec. Pusako · Kab. Siak</div>
             </div>
         </a>
@@ -294,15 +294,14 @@
         <div class="row g-4">
             <div class="col-lg-4">
                 <div class="d-flex align-items-center gap-2 mb-3">
-                    <div style="width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:10px;
-                                display:flex;align-items:center;justify-content:center;font-size:1.2rem;">🏛️</div>
+                    <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 38px; width: auto; object-fit: contain;">
                     <div>
-                        <div style="font-weight:800;color:#fff;font-size:.9rem;">Desa Benayah</div>
+                        <div style="font-weight:800;color:#fff;font-size:.9rem;">Desa Dosan</div>
                         <div style="font-size:.72rem;color:rgba(255,255,255,.5);">Kec. Pusako · Kab. Siak</div>
                     </div>
                 </div>
                 <p style="font-size:.82rem;line-height:1.7;">
-                    Portal resmi Pemerintah Desa Benayah untuk layanan administrasi dan informasi masyarakat.
+                    Portal resmi Pemerintah Desa Dosan untuk layanan administrasi dan informasi masyarakat.
                 </p>
             </div>
             <div class="col-lg-2 col-md-4">
@@ -324,16 +323,16 @@
             <div class="col-lg-3 col-md-4">
                 <h5>Kontak</h5>
                 <ul>
-                    <li><a href="#"><i class="bi bi-geo-alt footer-icon"></i>Desa Benayah, Kec. Pusako</a></li>
+                    <li><a href="#"><i class="bi bi-geo-alt footer-icon"></i>Desa Dosan, Kec. Pusako</a></li>
                     <li><a href="tel:+62761123456"><i class="bi bi-telephone footer-icon"></i>(0761) 123-456</a></li>
-                    <li><a href="mailto:desabenayah@siak.go.id"><i class="bi bi-envelope footer-icon"></i>desabenayah@siak.go.id</a></li>
+                    <li><a href="mailto:desadosan@siak.go.id"><i class="bi bi-envelope footer-icon"></i>desadosan@siak.go.id</a></li>
                     <li><span style="font-size:.82rem;"><i class="bi bi-clock footer-icon"></i>Senin–Jumat 08.00–15.00</span></li>
                 </ul>
             </div>
         </div>
     </div>
     <div class="pub-footer-bottom">
-        &copy; {{ date('Y') }} Pemerintah Desa Benayah &mdash; Sistem Informasi Desa
+        &copy; {{ date('Y') }} Pemerintah Desa Dosan &mdash; Sistem Informasi Desa
     </div>
 </footer>
 

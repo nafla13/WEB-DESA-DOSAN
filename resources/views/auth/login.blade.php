@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Masuk — Sistem Informasi Desa Benayah</title>
+    <title>Masuk — Sistem Informasi Desa Dosan</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
@@ -177,8 +177,8 @@
     {{-- Left Panel --}}
     <div class="panel-left d-none d-md-flex">
         <div class="inner">
-            <div class="village-emblem">🏛️</div>
-            <div class="village-title">Desa Benayah</div>
+            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 70px; width: auto; object-fit: contain; margin-bottom: 1rem;">
+            <div class="village-title">Desa Dosan</div>
             <div class="village-sub">Kecamatan Pusako · Kabupaten Siak · Riau</div>
             <h1>Sistem Informasi<br>Desa Digital</h1>
             <p style="color:rgba(255,255,255,.75); font-size:.875rem; line-height:1.7;">
@@ -198,10 +198,10 @@
     <div class="panel-right">
         <div class="login-card">
             <div class="text-center mb-4 d-md-none">
-                <div style="font-size:2.5rem; margin-bottom:.5rem;">🏛️</div>
+                <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 54px; width: auto; object-fit: contain; margin-bottom: .5rem;">
             </div>
             <h2>Selamat Datang</h2>
-            <p>Masuk ke portal Sistem Informasi Desa Benayah</p>
+            <p>Masuk ke portal Sistem Informasi Desa Dosan</p>
 
             {{-- Session Status --}}
             @if(session('status'))

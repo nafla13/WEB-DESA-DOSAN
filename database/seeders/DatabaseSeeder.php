@@ -16,8 +16,8 @@ class DatabaseSeeder extends Seeder
     {
         // ─── Admin User ────────────────────────────────────────────
         $admin = User::create([
-            'name'              => 'Admin Desa Benayah',
-            'email'             => 'admin@sidbenayah.desa.id',
+            'name'              => 'Admin Desa Dosan',
+            'email'             => 'admin@dosan.desa.id',
             'password'          => Hash::make('password'),
             'role'              => 'admin',
             'email_verified_at' => now(),
@@ -36,7 +36,7 @@ class DatabaseSeeder extends Seeder
             [
                 'no_kk'           => '1404060201234567',
                 'kepala_keluarga' => 'Ahmad Fauzi',
-                'alamat'          => 'Jl. Benayah Indah No. 5',
+                'alamat'          => 'Jl. Dosan Indah No. 5',
                 'rt'              => '002',
                 'rw'              => '001',
                 'dusun'           => 'Dusun II Tengah',
@@ -116,7 +116,7 @@ class DatabaseSeeder extends Seeder
         // ─── Warga User Account ───────────────────────────────────
         $wargaUser = User::create([
             'name'              => 'Budi Santoso',
-            'email'             => 'warga@sidbenayah.desa.id',
+            'email'             => 'warga@dosan.desa.id',
             'password'          => Hash::make('password'),
             'role'              => 'warga',
             'email_verified_at' => now(),
@@ -128,17 +128,17 @@ class DatabaseSeeder extends Seeder
         $beritaData = [
             [
                 'judul'        => 'Musyawarah Desa Bahas Penggunaan Dana Desa 2025',
-                'konten'       => 'Desa Benayah mengadakan musyawarah desa yang membahas rencana penggunaan dana desa tahun 2025. Musyawarah dihadiri oleh seluruh perangkat desa, BPD, tokoh masyarakat, dan perwakilan warga dari setiap dusun. Dalam musyawarah tersebut, disepakati beberapa program prioritas antara lain pembangunan jalan rabat beton di Dusun II, pembangunan posyandu baru, dan pengadaan alat pertanian untuk kelompok tani desa.',
+                'konten'       => 'Desa Dosan mengadakan musyawarah desa yang membahas rencana penggunaan dana desa tahun 2025. Musyawarah dihadiri oleh seluruh perangkat desa, BPD, tokoh masyarakat, dan perwakilan warga dari setiap dusun. Dalam musyawarah tersebut, disepakati beberapa program prioritas antara lain pembangunan jalan rabat beton di Dusun II, pembangunan posyandu baru, dan pengadaan alat pertanian untuk kelompok tani desa.',
                 'published_at' => now()->subDays(2),
             ],
             [
                 'judul'        => 'Pengumuman: Pemutakhiran Data Kependudukan 2025',
-                'konten'       => 'Pemerintah Desa Benayah memberitahukan kepada seluruh warga bahwa akan diadakan kegiatan pemutakhiran data kependudukan. Seluruh warga dimohon untuk hadir dan membawa dokumen kependudukan seperti KTP, KK, dan akta kelahiran. Kegiatan akan dilaksanakan di Balai Desa Benayah mulai tanggal 1 hingga 15 Juli 2025.',
+                'konten'       => 'Pemerintah Desa Dosan memberitahukan kepada seluruh warga bahwa akan diadakan kegiatan pemutakhiran data kependudukan. Seluruh warga dimohon untuk hadir dan membawa dokumen kependudukan seperti KTP, KK, dan akta kelahiran. Kegiatan akan dilaksanakan di Balai Desa Dosan mulai tanggal 1 hingga 15 Juli 2025.',
                 'published_at' => now()->subDays(5),
             ],
             [
-                'judul'        => 'Desa Benayah Raih Predikat Desa Terbaik di Kabupaten Siak',
-                'konten'       => 'Pemerintah Kabupaten Siak memberikan penghargaan kepada Desa Benayah atas prestasi yang dicapai dalam berbagai bidang pembangunan dan pelayanan masyarakat. Penghargaan ini diraih berkat kerja keras seluruh aparatur desa dan partisipasi aktif masyarakat dalam setiap program pembangunan desa.',
+                'judul'        => 'Desa Dosan Raih Predikat Desa Terbaik di Kabupaten Siak',
+                'konten'       => 'Pemerintah Kabupaten Siak memberikan penghargaan kepada Desa Dosan atas prestasi yang dicapai dalam berbagai bidang pembangunan dan pelayanan masyarakat. Penghargaan ini diraih berkat kerja keras seluruh aparatur desa dan partisipasi aktif masyarakat dalam setiap program pembangunan desa.',
                 'published_at' => now()->subDays(10),
             ],
         ];
@@ -164,7 +164,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         echo "\n✅  Seeder selesai! Akun demo:\n";
-        echo "   Admin  : admin@sidbenayah.desa.id / password\n";
-        echo "   Warga  : warga@sidbenayah.desa.id / password\n\n";
+        echo "   Admin  : admin@dosan.desa.id / password\n";
+        echo "   Warga  : warga@dosan.desa.id / password\n\n";
     }
 }

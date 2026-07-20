@@ -13,7 +13,7 @@ class DesaSettingController extends Controller
     public function profil()
     {
         $setting = [
-            'nama_desa'      => DesaSetting::get('nama_desa', 'Desa Benayah'),
+            'nama_desa'      => DesaSetting::get('nama_desa', 'Desa Dosan'),
             'kecamatan'      => DesaSetting::get('kecamatan', 'Pusako'),
             'kabupaten'      => DesaSetting::get('kabupaten', 'Siak'),
             'provinsi'       => DesaSetting::get('provinsi', 'Riau'),
@@ -63,7 +63,7 @@ class DesaSettingController extends Controller
     // ── Visi & Misi ─────────────────────────────────────────
     public function visiMisi()
     {
-        $visi = DesaSetting::get('visi', '"Terwujudnya Desa Benayah yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu"');
+        $visi = DesaSetting::get('visi', '"Terwujudnya Desa Dosan yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu"');
         $misi = DesaSetting::get('misi', [
             'Meningkatkan kualitas pelayanan pemerintahan yang bersih, transparan, dan akuntabel.',
             'Meningkatkan perekonomian masyarakat melalui pengembangan potensi desa.',

@@ -128,7 +128,7 @@ class WargaController extends Controller
 
         $headers = [
             'Content-Type'        => 'text/csv; charset=UTF-8',
-            'Content-Disposition' => 'attachment; filename="data-warga-benayah-' . now()->format('Y-m-d') . '.csv"',
+            'Content-Disposition' => 'attachment; filename="data-warga-dosan-' . now()->format('Y-m-d') . '.csv"',
         ];
 
         $callback = function () use ($wargas) {

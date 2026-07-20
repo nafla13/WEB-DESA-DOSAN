@@ -1,6 +1,6 @@
 @extends('public.layout')
 @section('title', 'Berita Desa')
-@section('meta-desc', 'Berita dan informasi terkini Desa Benayah, Kecamatan Pusako, Kabupaten Siak.')
+@section('meta-desc', 'Berita dan informasi terkini Desa Dosan, Kecamatan Pusako, Kabupaten Siak.')
 
 @section('content')
 
@@ -15,7 +15,7 @@
         </nav>
         <h1 class="mb-1">Berita & Informasi</h1>
         <p style="color:rgba(255,255,255,.75);margin:0;font-size:.92rem;">
-            Kabar terkini seputar Desa Benayah
+            Kabar terkini seputar Desa Dosan
         </p>
     </div>
 </div>
