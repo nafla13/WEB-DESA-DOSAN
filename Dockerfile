@@ -7,7 +7,7 @@ COPY . .
 RUN npm run build
 
 # Stage 2: PHP Apache Production Environment
-FROM php:8.2-apache
+FROM php:8.3-apache
 
 # Install System Dependencies & PHP Extensions
 RUN apt-get update && apt-get install -y \
