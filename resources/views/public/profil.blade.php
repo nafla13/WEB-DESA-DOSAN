@@ -154,7 +154,7 @@
                                             box-shadow:0 4px 15px rgba(30,94,32,.25);">
                                     <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;
                                                 letter-spacing:1px;opacity:.8;margin-bottom:.3rem;">Penghulu</div>
-                                    <div style="font-size:1rem;font-weight:800;">ANDRI WIHADI</div>
+                                    <div style="font-size:1rem;font-weight:800;">ZAMRI, S. Ag</div>
                                 </div>
                             </div>
 
@@ -185,9 +185,9 @@
                                     {{-- Juru Tulis boxes --}}
                                     @php
                                         $juruTulis = [
-                                            ['no' => 'I',   'nama' => 'AFRIYANTI'],
-                                            ['no' => 'II',  'nama' => 'ROFAI'],
-                                            ['no' => 'III', 'nama' => 'RIKA DAMAYANTI'],
+                                            ['no' => 'I',   'nama' => 'YUSMIDAR'],
+                                            ['no' => 'II',  'nama' => 'JUFRIZAL'],
+                                            ['no' => 'III', 'nama' => 'M. ANIZAR'],
                                         ];
                                     @endphp
                                     <div style="display:flex;gap:8px;width:100%;">
@@ -218,9 +218,9 @@
                                     {{-- Kepala Dusun boxes --}}
                                     @php
                                         $kadus = [
-                                            ['no' => 'I',   'nama' => 'SAMSUDIN'],
-                                            ['no' => 'II',  'nama' => 'RUSMADI'],
-                                            ['no' => 'III', 'nama' => 'JON HENDRI PUTRA'],
+                                            ['no' => '01',  'nama' => 'FITRAH'],
+                                            ['no' => '02',  'nama' => 'SUBRANTAS'],
+                                            ['no' => '03',  'nama' => 'SAMSUL BAHRI, S. Sos'],
                                         ];
                                     @endphp
                                     <div style="display:flex;gap:8px;width:100%;">
@@ -247,7 +247,7 @@
                                                 padding:.85rem 1rem;text-align:center;border:2px solid #a5d6a7;">
                                         <div style="font-size:.65rem;color:#2e7d32;font-weight:700;
                                                     text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Kerani</div>
-                                        <div style="font-size:.92rem;font-weight:800;color:#1a2e1a;">KHAIRUL</div>
+                                        <div style="font-size:.92rem;font-weight:800;color:#1a2e1a;">SYUFNO SUSILO. M</div>
                                     </div>
 
                                     {{-- Garis turun dari Kerani --}}
@@ -262,8 +262,8 @@
                                      {{-- Kaur boxes --}}
                                      @php
                                          $kaur = [
-                                             ['jabatan' => 'Kaur Keuangan',    'nama' => 'YUFIS ARIO YUBA', 'icon' => '💰'],
-                                             ['jabatan' => 'Kaur Perencanaan', 'nama' => 'RATS',             'icon' => '📊'],
+                                             ['jabatan' => 'Kaur Keuangan',    'nama' => 'NUR AFNI, S. I. P', 'icon' => '💰'],
+                                             ['jabatan' => 'Kaur Perencanaan', 'nama' => 'IRWAN SALEH, NST',   'icon' => '📊'],
                                          ];
                                      @endphp
                                      <div style="display:flex;gap:8px;width:100%;">
@@ -339,9 +339,10 @@
                                 ['label' => 'Provinsi',       'value' => 'Riau'],
                                 ['label' => 'Kabupaten',      'value' => 'Siak'],
                                 ['label' => 'Kecamatan',      'value' => 'Pusako'],
-                                ['label' => 'Kode Desa',      'value' => '14.08.XX.XXXX'],
-                                ['label' => 'Luas Wilayah',   'value' => '± XXX Ha'],
-                                ['label' => 'Jumlah Dusun',   'value' => 'XX Dusun'],
+                                ['label' => 'Kode Desa',      'value' => '14.08.14.2003'],
+                                ['label' => 'Luas Wilayah',   'value' => '±11.250 Ha'],
+                                ['label' => 'Jumlah Dusun',   'value' => '3 Dusun'],
+                                ['label' => 'Penduduk',       'value' => '±635 Orang (168 KK)'],
                             ];
                         @endphp
                         @foreach($identitas as $id)

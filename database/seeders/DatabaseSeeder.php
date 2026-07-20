@@ -163,6 +163,60 @@ class DatabaseSeeder extends Seeder
             'keterangan_admin' => 'Surat telah ditandatangani. Silakan ambil di kantor desa.',
         ]);
 
+        // ─── Desa Settings Seeder ─────────────────────────────────
+        \App\Models\DesaSetting::setMany([
+            'nama_desa'       => 'Desa Dosan',
+            'kecamatan'       => 'Pusako',
+            'kabupaten'       => 'Siak',
+            'provinsi'        => 'Riau',
+            'kode_desa'       => '14.08.14.2003',
+            'luas_wilayah'    => '±11.250 Ha',
+            'jumlah_dusun'    => '3 Dusun',
+            'jumlah_penduduk' => '635 Orang (168 KK)',
+            'telepon'         => '(0761) 123-456',
+            'email'           => 'desadosan@siak.go.id',
+            'alamat_kantor'   => 'Jl. Utama Desa Dosan, Kec. Pusako, Kab. Siak, Riau',
+            'sejarah'         => "Desa Dosan tidak diketahui pasti kapan berdirinya, namun diperkirakan sudah ada sejak masa Kerajaan Siak Sri Indrapura atau kolonial Belanda, bermula dari perantau suku Mandau yang berladang di tepian sungai dan menamainya Sungai Dusun.\n\nNama desa kemudian berubah menjadi Tanjung Medan setelah kedatangan perantau Kampar pimpinan Buyung Hitam, lalu ditetapkan menjadi Desa Dosan saat terbentuknya Kabupaten Siak untuk melestarikan nama sungai bersejarah (Sei Dosan).\n\nSecara administratif, desa ini berada di Kecamatan Pusako, Kabupaten Siak, dengan luas sekitar 11.250 Ha dan penduduk sekitar 635 orang (168 KK) yang mayoritas beretnis Melayu, baik penduduk asli maupun perantau dari suku Mandau dan Kampar, yang masih menjalankan adat istiadat Melayu terutama dalam prosesi pernikahan.\n\nKearifan lokal masyarakat Dosan juga tercermin dalam pengelolaan hutan dan alam, seperti larangan menebang pohon yang sudah dililit akar, ritual 'menyemah' sebelum membuka lahan, serta keberadaan 'Hutan Tali Tanjung' yang dianggap sakral sebagai pelindung dari angin. Saat ini terdapat hutan lindung seluas 400 ha di sekitar Danau Naga Sakti yang dikelola berdasarkan Peraturan Desa No.VI/Perdes/VII/2011, lengkap dengan legenda asal-usul danau berupa kisah seekor ular jelmaan manusia.",
+            'visi'            => '"Terwujudnya Desa Dosan yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu serta Pelestarian Lingkungan Hidup"',
+            'misi'            => [
+                'Meningkatkan kualitas pelayanan pemerintahan yang bersih, transparan, dan akuntabel.',
+                'Meningkatkan perekonomian masyarakat melalui pengembangan potensi desa dan kelestarian alam.',
+                'Membangun dan meningkatkan infrastruktur desa yang merata dan berkualitas.',
+                'Meningkatkan kualitas sumber daya manusia melalui pendidikan dan kesehatan.',
+                'Melestarikan nilai-nilai adat istiadat, budaya Melayu, serta kearifan lokal pengelolaan hutan dan Danau Naga Sakti.',
+            ]
+        ]);
+
+        // ─── Struktur Organisasi Seeder ─────────────────────────────
+        $struktur = [
+            ['nama' => 'ZAMRI, S. Ag', 'jabatan' => 'Penghulu (Kepala Desa)', 'urutan' => 1],
+            ['nama' => 'SYUFNO SUSILO. M', 'jabatan' => 'Kerani (Sekretaris Desa)', 'urutan' => 2],
+            ['nama' => 'YUSMIDAR', 'jabatan' => 'Juru Tulis I', 'urutan' => 3],
+            ['nama' => 'JUFRIZAL', 'jabatan' => 'Juru Tulis II', 'urutan' => 4],
+            ['nama' => 'M. ANIZAR', 'jabatan' => 'Juru Tulis III', 'urutan' => 5],
+            ['nama' => 'NUR AFNI, S. I. P', 'jabatan' => 'Kaur Keuangan', 'urutan' => 6],
+            ['nama' => 'IRWAN SALEH, NST', 'jabatan' => 'Kaur Perencanaan', 'urutan' => 7],
+            ['nama' => 'FITRAH', 'jabatan' => 'Kepala Dusun 01', 'urutan' => 8],
+            ['nama' => 'BURHAN', 'jabatan' => 'Ketua RK 01', 'urutan' => 9],
+            ['nama' => 'AFRIZON AZUAR', 'jabatan' => 'Ketua RT 01', 'urutan' => 10],
+            ['nama' => 'DAHARI SIREGAR', 'jabatan' => 'Ketua RT 02', 'urutan' => 11],
+            ['nama' => 'SUBRANTAS', 'jabatan' => 'Kepala Dusun 02', 'urutan' => 12],
+            ['nama' => 'ASRIL', 'jabatan' => 'Ketua RK 02', 'urutan' => 13],
+            ['nama' => 'HERMAWAN', 'jabatan' => 'Ketua RT 03', 'urutan' => 14],
+            ['nama' => 'NASR HERU S', 'jabatan' => 'Ketua RT 04', 'urutan' => 15],
+            ['nama' => 'SAMSUL BAHRI, S. Sos', 'jabatan' => 'Kepala Dusun 03', 'urutan' => 16],
+            ['nama' => 'SAMSUL BAHRI K', 'jabatan' => 'Ketua RK 03', 'urutan' => 17],
+            ['nama' => 'GUNANTA', 'jabatan' => 'Ketua RT 05', 'urutan' => 18],
+            ['nama' => 'SADIKIN', 'jabatan' => 'Ketua RT 06', 'urutan' => 19],
+        ];
+
+        foreach ($struktur as $st) {
+            \App\Models\StrukturOrganisasi::updateOrCreate(
+                ['nama' => $st['nama'], 'jabatan' => $st['jabatan']],
+                $st
+            );
+        }
+
         echo "\n✅  Seeder selesai! Akun demo:\n";
         echo "   Admin  : admin@dosan.desa.id / password\n";
         echo "   Warga  : warga@dosan.desa.id / password\n\n";

@@ -23,6 +23,8 @@ php artisan storage:link --no-interaction || true
 if [ "$RUN_MIGRATIONS" = "true" ]; then
     echo "Running database migrations..."
     php artisan migrate --force --no-interaction
+    echo "Seeding database..."
+    php artisan db:seed --force --no-interaction || true
 fi
 
 # Optimization caches
