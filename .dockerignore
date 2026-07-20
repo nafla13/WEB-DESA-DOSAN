@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+vendor/
+node_modules/
+public/build/
+storage/*.key
+storage/logs/*
+storage/framework/views/*
+storage/framework/cache/*
+storage/framework/sessions/*
