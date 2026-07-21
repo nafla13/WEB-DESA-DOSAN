@@ -42,8 +42,8 @@
 </div>
 
 {{-- Print Header (hanya tampil saat print) --}}
-<div class="print-only text-center mb-4" style="border-bottom:2px solid #2e7d32;padding-bottom:1rem;">
-    <h3 style="color:#1b5e20;font-weight:800;">PEMERINTAH DESA DOSAN</h3>
+<div class="print-only text-center mb-4" style="border-bottom:2px solid #1e3a8a;padding-bottom:1rem;">
+    <h3 style="color:#0b192c;font-weight:800;">PEMERINTAH DESA DOSAN</h3>
     <p style="margin:0;font-size:.9rem;">Kecamatan Pusako · Kabupaten Siak · Provinsi Riau</p>
     <h4 class="mt-3" style="text-transform:uppercase;letter-spacing:2px;">Surat Pengajuan: {{ $pengajuanSurat->jenis_surat }}</h4>
     <p style="color:#666;font-size:.85rem;">No. {{ str_pad($pengajuanSurat->id, 5, '0', STR_PAD_LEFT) }} / SID / {{ $pengajuanSurat->created_at->format('Y') }}</p>
@@ -54,43 +54,43 @@
         {{-- Info Pengajuan --}}
         <div class="form-card mb-3 p-0 overflow-hidden">
             <div class="px-4 py-3 d-flex align-items-center gap-3"
-                 style="background:linear-gradient(90deg,#f8faf8,#fff);border-bottom:2px solid #e8f5e9;">
-                <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
-                            border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1b5e20;">
+                 style="background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:2px solid #eff6ff;">
+                <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
+                            border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1e3a8a;">
                     <i class="bi bi-file-earmark-text"></i>
                 </div>
-                <h6 class="mb-0 fw-700" style="color:#1a2e1a;">Info Pengajuan</h6>
+                <h6 class="mb-0 fw-700" style="color:#0b192c;">Info Pengajuan</h6>
                 <span class="badge ms-auto bg-{{ $pengajuanSurat->status_color }}">{{ $pengajuanSurat->status }}</span>
             </div>
             <div class="p-4">
                 <div class="row g-3">
                     <div class="col-sm-6">
-                        <div style="background:#f8faf8;border-radius:10px;padding:.8rem;">
+                        <div style="background:#f8fafc;border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Jenis Surat</div>
                             <div class="fw-600" style="color:#111827;">{{ $pengajuanSurat->jenis_surat }}</div>
                         </div>
                     </div>
                     <div class="col-sm-6">
-                        <div style="background:#f8faf8;border-radius:10px;padding:.8rem;">
+                        <div style="background:#f8fafc;border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Tanggal Pengajuan</div>
                             <div class="fw-600" style="color:#111827;">{{ $pengajuanSurat->created_at->isoFormat('D MMMM YYYY, HH:mm') }} WIB</div>
                         </div>
                     </div>
                     <div class="col-12">
-                        <div style="background:#f8faf8;border-radius:10px;padding:.8rem;">
+                        <div style="background:#f8fafc;border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Keperluan / Keterangan</div>
                             <div style="color:#374151;line-height:1.7;">{{ $pengajuanSurat->keperluan }}</div>
                         </div>
                     </div>
                     @if($pengajuanSurat->keterangan_admin)
                     <div class="col-12">
-                        <div style="background:{{ $pengajuanSurat->status==='Ditolak' ? '#fef2f2' : '#f0fdf4' }};
-                                    border:1px solid {{ $pengajuanSurat->status==='Ditolak' ? '#fecaca' : '#bbf7d0' }};
+                        <div style="background:{{ $pengajuanSurat->status==='Ditolak' ? '#fef2f2' : '#eff6ff' }};
+                                    border:1px solid {{ $pengajuanSurat->status==='Ditolak' ? '#fecaca' : '#bfdbfe' }};
                                     border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">
                                 <i class="bi bi-chat-left-text me-1"></i>Keterangan Admin
                             </div>
-                            <div style="color:{{ $pengajuanSurat->status==='Ditolak' ? '#991b1b' : '#166534' }};line-height:1.7;">
+                            <div style="color:{{ $pengajuanSurat->status==='Ditolak' ? '#991b1b' : '#1e3a8a' }};line-height:1.7;">
                                 {{ $pengajuanSurat->keterangan_admin }}
                             </div>
                         </div>
@@ -104,12 +104,12 @@
         @if($pengajuanSurat->warga)
         <div class="form-card p-0 overflow-hidden">
             <div class="px-4 py-3 d-flex align-items-center gap-3"
-                 style="background:linear-gradient(90deg,#f8faf8,#fff);border-bottom:2px solid #e8f5e9;">
+                 style="background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:2px solid #eff6ff;">
                 <div style="width:36px;height:36px;background:linear-gradient(135deg,#dbeafe,#bfdbfe);
                             border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1e40af;">
                     <i class="bi bi-person"></i>
                 </div>
-                <h6 class="mb-0 fw-700" style="color:#1a2e1a;">Data Pemohon</h6>
+                <h6 class="mb-0 fw-700" style="color:#0b192c;">Data Pemohon</h6>
                 <a href="{{ route('admin.warga.show', $pengajuanSurat->warga) }}"
                    class="btn btn-sm ms-auto no-print"
                    style="background:#dbeafe;color:#1e40af;border-radius:8px;font-weight:600;font-size:.78rem;">
@@ -129,7 +129,7 @@
                     @endphp
                     @foreach($pemohon as $f)
                     <div class="col-sm-6">
-                        <div style="background:#f8faf8;border-radius:10px;padding:.8rem;">
+                        <div style="background:#f8fafc;border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">{{ $f['label'] }}</div>
                             <div class="fw-600" style="color:#111827;{{ ($f['mono'] ?? false) ? 'font-family:monospace;letter-spacing:.5px;' : '' }}">{{ $f['value'] }}</div>
                         </div>
@@ -137,7 +137,7 @@
                     @endforeach
                     @if($warga->kartuKeluarga)
                     <div class="col-12">
-                        <div style="background:linear-gradient(90deg,#e8f5e9,#f1f8f1);border:1px solid #c8e6c9;border-radius:10px;padding:.8rem;">
+                        <div style="background:linear-gradient(90deg,#eff6ff,#f8fafc);border:1px solid #bfdbfe;border-radius:10px;padding:.8rem;">
                             <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Alamat</div>
                             <div class="fw-600" style="color:#111827;">
                                 {{ $warga->kartuKeluarga->alamat }},
@@ -158,12 +158,12 @@
         {{-- Status Update Form --}}
         <div class="form-card mb-3 p-0 overflow-hidden">
             <div class="px-4 py-3 d-flex align-items-center gap-3"
-                 style="background:linear-gradient(90deg,#f8faf8,#fff);border-bottom:2px solid #fde68a;">
+                 style="background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:2px solid #fde68a;">
                 <div style="width:36px;height:36px;background:linear-gradient(135deg,#fef3c7,#fde68a);
                             border-radius:10px;display:flex;align-items:center;justify-content:center;color:#92400e;">
                     <i class="bi bi-arrow-repeat"></i>
                 </div>
-                <h6 class="mb-0 fw-700" style="color:#1a2e1a;">Update Status</h6>
+                <h6 class="mb-0 fw-700" style="color:#0b192c;">Update Status</h6>
             </div>
             <div class="p-4">
                 <form method="POST" action="{{ route('admin.surat.update-status', $pengajuanSurat) }}">
@@ -182,8 +182,8 @@
                                     <div class="status-option p-2 text-center rounded-3 border"
                                          style="font-size:.82rem;font-weight:600;transition:all .15s;
                                                 border-color: {{ $pengajuanSurat->status === $s ? 'var(--primary)' : '#e5e7eb' }};
-                                                background: {{ $pengajuanSurat->status === $s ? '#e8f5e9' : '#fff' }};
-                                                color: {{ $pengajuanSurat->status === $s ? '#1b5e20' : '#6b7280' }};">
+                                                background: {{ $pengajuanSurat->status === $s ? '#eff6ff' : '#fff' }};
+                                                color: {{ $pengajuanSurat->status === $s ? '#1e3a8a' : '#6b7280' }};">
                                         <span class="badge bg-{{ $c }} d-block mb-1">{{ $s }}</span>
                                     </div>
                                 </label>
@@ -210,8 +210,8 @@
         {{-- Timeline Status --}}
         <div class="form-card p-0 overflow-hidden">
             <div class="px-4 py-3"
-                 style="background:linear-gradient(90deg,#f8faf8,#fff);border-bottom:1px solid #e5e7eb;">
-                <span class="fw-700" style="font-size:.875rem;color:#1a2e1a;">
+                 style="background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:1px solid #e5e7eb;">
+                <span class="fw-700" style="font-size:.875rem;color:#0b192c;">
                     <i class="bi bi-clock-history me-2 text-muted"></i>Riwayat Status
                 </span>
             </div>
@@ -220,7 +220,7 @@
                     $statuses = [
                         ['Diajukan', $pengajuanSurat->created_at, '#f59e0b', true],
                         ['Diproses', in_array($pengajuanSurat->status, ['Diproses','Selesai','Ditolak']) ? $pengajuanSurat->updated_at : null, '#3b82f6', in_array($pengajuanSurat->status, ['Diproses','Selesai','Ditolak'])],
-                        [$pengajuanSurat->status === 'Ditolak' ? 'Ditolak' : 'Selesai', $pengajuanSurat->status === 'Selesai' || $pengajuanSurat->status === 'Ditolak' ? $pengajuanSurat->updated_at : null, $pengajuanSurat->status === 'Ditolak' ? '#ef4444' : '#10b981', $pengajuanSurat->status === 'Selesai' || $pengajuanSurat->status === 'Ditolak'],
+                        [$pengajuanSurat->status === 'Ditolak' ? 'Ditolak' : 'Selesai', $pengajuanSurat->status === 'Selesai' || $pengajuanSurat->status === 'Ditolak' ? $pengajuanSurat->updated_at : null, $pengajuanSurat->status === 'Ditolak' ? '#ef4444' : '#1e3a8a', $pengajuanSurat->status === 'Selesai' || $pengajuanSurat->status === 'Ditolak'],
                     ];
                 @endphp
                 <div style="padding-left:1.5rem; position:relative;">
@@ -258,9 +258,9 @@
                 el.style.color       = '#6b7280';
             });
             const opt = radio.nextElementSibling;
-            opt.style.borderColor = '#2e7d32';
-            opt.style.background  = '#e8f5e9';
-            opt.style.color       = '#1b5e20';
+            opt.style.borderColor = '#1e3a8a';
+            opt.style.background  = '#eff6ff';
+            opt.style.color       = '#1e3a8a';
         });
     });
 </script>

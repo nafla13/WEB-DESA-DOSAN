@@ -155,15 +155,15 @@
             color: #9ca3af; cursor: pointer; padding: 0;
             font-size: 1rem; z-index: 5;
         }
-        .password-toggle:hover { color: #2e7d32; }
+        .password-toggle:hover { color: #1e3a8a; }
 
-        .form-check-input:checked { background-color: #2e7d32; border-color: #2e7d32; }
+        .form-check-input:checked { background-color: #1e3a8a; border-color: #1e3a8a; }
 
         .back-link {
             text-align: center; margin-top: 1.5rem;
             font-size: .82rem; color: #9ca3af;
         }
-        .back-link a { color: #2e7d32; font-weight: 600; text-decoration: none; }
+        .back-link a { color: #1e3a8a; font-weight: 600; text-decoration: none; }
         .back-link a:hover { text-decoration: underline; }
 
         @media (max-width: 767.98px) {
@@ -265,7 +265,7 @@
                     </div>
                     @if(Route::has('password.request'))
                         <a href="{{ route('password.request') }}"
-                           style="font-size:.82rem; color:#2e7d32; text-decoration:none; font-weight:600;">
+                           style="font-size:.82rem; color:#1e3a8a; text-decoration:none; font-weight:600;">
                             Lupa password?
                         </a>
                     @endif

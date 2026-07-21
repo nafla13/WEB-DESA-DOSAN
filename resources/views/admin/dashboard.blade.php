@@ -138,7 +138,7 @@
     <div class="col-md-3">
         <div class="stat-card h-100">
             <h6 class="fw-600 mb-3" style="font-size:.875rem; color:#374151;">
-                <i class="bi bi-graph-up me-1 text-success"></i>Tren Surat (6 Bulan)
+                <i class="bi bi-graph-up me-1 text-primary"></i>Tren Surat (6 Bulan)
             </h6>
             <div class="trend-chart-container">
                 <canvas id="trendChart"></canvas>
@@ -212,7 +212,7 @@
     const trendLabels    = @json($trendLabels);
     const trendData      = @json($trendData);
 
-    const palette = ['#2e7d32','#43a047','#f59e0b','#3b82f6','#8b5cf6','#ef4444','#10b981'];
+    const palette = ['#0b192c','#1e3a8a','#2563eb','#f59e0b','#8b5cf6','#ef4444','#3b82f6'];
 
     // Agama Doughnut
     new Chart(document.getElementById('agamaChart'), {
@@ -241,7 +241,7 @@
             labels: Object.keys(pendidikanData).map(k => k.length > 10 ? k.slice(0,10)+'…' : k),
             datasets: [{
                 data: Object.values(pendidikanData),
-                backgroundColor: '#43a047',
+                backgroundColor: '#1e3a8a',
                 borderRadius: 5,
                 borderSkipped: false
             }]
@@ -263,12 +263,12 @@
             datasets: [{
                 label: 'Pengajuan Surat',
                 data: trendData,
-                borderColor: '#2e7d32',
-                backgroundColor: 'rgba(46,125,50,.1)',
+                borderColor: '#1e3a8a',
+                backgroundColor: 'rgba(30,58,138,.1)',
                 borderWidth: 2.5,
                 fill: true,
                 tension: 0.4,
-                pointBackgroundColor: '#2e7d32',
+                pointBackgroundColor: '#1e3a8a',
                 pointRadius: 4,
                 pointHoverRadius: 6
             }]

@@ -286,12 +286,12 @@
             font-weight: 700;
             color: var(--primary);
             text-decoration: none;
-            background: #f8faf8;
-            border-top: 1px solid #e9ede9;
+            background: #f8fafc;
+            border-top: 1px solid #e2e8f0;
             transition: background 0.2s;
         }
         .notification-footer:hover {
-            background: #e8f5e9;
+            background: #eff6ff;
             color: var(--primary-dark);
         }
 
@@ -409,7 +409,7 @@
             @php
                 $userName = auth()->user()->name;
                 $initials = collect(explode(' ', $userName))->take(2)->map(fn($w) => strtoupper($w[0]))->implode('');
-                $avatarColors = ['#2e7d32','#1565c0','#6a1b9a','#e65100','#00695c','#4527a0','#283593'];
+                $avatarColors = ['#0b192c','#1565c0','#6a1b9a','#e65100','#00695c','#4527a0','#283593'];
                 $avatarColor  = $avatarColors[crc32($userName) % count($avatarColors)];
             @endphp
             <div class="user-avatar" style="background: {{ $avatarColor }};" title="{{ $userName }}">

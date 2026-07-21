@@ -73,18 +73,18 @@
     <div class="col-md-6">
         <a href="{{ route('warga.surat.create') }}" class="text-decoration-none">
             <div class="stat-card d-flex align-items-center gap-3"
-                 style="border-left: 4px solid #2e7d32; transition: all .25s;">
+                 style="border-left: 4px solid #1e3a8a; transition: all .25s;">
                 <div class="icon-box"
-                     style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9); color:#1b5e20; flex-shrink:0;">
+                     style="background:linear-gradient(135deg,#eff6ff,#dbeafe); color:#1e3a8a; flex-shrink:0;">
                     <i class="bi bi-file-earmark-plus"></i>
                 </div>
                 <div class="flex-grow-1">
-                    <div class="fw-700" style="color:#1a2e1a;">Ajukan Surat Baru</div>
+                    <div class="fw-700" style="color:#0b192c;">Ajukan Surat Baru</div>
                     <small class="text-muted">SKTM, Domisili, KTP, dan lainnya</small>
                 </div>
-                <div style="width:32px;height:32px;background:#e8f5e9;border-radius:50%;
+                <div style="width:32px;height:32px;background:#eff6ff;border-radius:50%;
                             display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                    <i class="bi bi-arrow-right text-success"></i>
+                    <i class="bi bi-arrow-right text-primary"></i>
                 </div>
             </div>
         </a>
@@ -98,7 +98,7 @@
                     <i class="bi bi-clock-history"></i>
                 </div>
                 <div class="flex-grow-1">
-                    <div class="fw-700" style="color:#1a2e1a;">Riwayat Pengajuan</div>
+                    <div class="fw-700" style="color:#0b192c;">Riwayat Pengajuan</div>
                     <small class="text-muted">Cek status surat yang diajukan</small>
                 </div>
                 @if($suratPending > 0)
@@ -123,7 +123,7 @@
                     <i class="bi bi-person-circle"></i>
                 </div>
                 <div class="flex-grow-1">
-                    <div class="fw-700" style="color:#1a2e1a;">Profil Saya</div>
+                    <div class="fw-700" style="color:#0b192c;">Profil Saya</div>
                     <small class="text-muted">Data kependudukan & password</small>
                 </div>
                 <div style="width:32px;height:32px;background:#ede9fe;border-radius:50%;
@@ -142,7 +142,7 @@
                     <i class="bi bi-newspaper"></i>
                 </div>
                 <div class="flex-grow-1">
-                    <div class="fw-700" style="color:#1a2e1a;">Berita Desa</div>
+                    <div class="fw-700" style="color:#0b192c;">Berita Desa</div>
                     <small class="text-muted">Informasi terkini Desa Dosan</small>
                 </div>
                 <div style="width:32px;height:32px;background:#fef3c7;border-radius:50%;
@@ -155,15 +155,15 @@
 </div>
 
 {{-- Data Kependudukan Preview --}}
-<div class="form-card" style="border: 1px solid #e8f5e9;">
+<div class="form-card" style="border: 1px solid #eff6ff;">
     <div class="d-flex align-items-center gap-3 mb-3">
-        <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
-                    border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1b5e20;">
+        <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
+                    border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1e3a8a;">
             <i class="bi bi-person-badge"></i>
         </div>
-        <h6 class="mb-0 fw-700" style="color:#1a2e1a;">Data Kependudukan</h6>
+        <h6 class="mb-0 fw-700" style="color:#0b192c;">Data Kependudukan</h6>
         <a href="{{ route('warga.profile') }}" class="btn btn-sm ms-auto"
-           style="background:#e8f5e9;color:#2e7d32;border-radius:8px;font-weight:600;font-size:.8rem;">
+           style="background:#eff6ff;color:#1e3a8a;border-radius:8px;font-weight:600;font-size:.8rem;">
             Lihat Selengkapnya <i class="bi bi-arrow-right"></i>
         </a>
     </div>

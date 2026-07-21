@@ -48,13 +48,13 @@
             <div style="height:170px;overflow:hidden;position:relative;background:#f0f4f0;">
                 <img src="{{ $berita->thumbnail_url }}" alt="{{ $berita->judul }}"
                      style="width:100%;height:100%;object-fit:cover;display:block;"
-                     onerror="this.parentNode.innerHTML='<div style=\'width:100%;height:100%;background:linear-gradient(135deg,#2e7d32,#43a047);display:flex;align-items:center;justify-content:center;font-size:2.5rem;\'>📰</div>'">
+                     onerror="this.parentNode.innerHTML='<div style=\'width:100%;height:100%;background:linear-gradient(135deg,#0b192c,#1e3a8a);display:flex;align-items:center;justify-content:center;font-size:2.5rem;\'>📰</div>'">
 
                 {{-- Status Badge Overlay --}}
                 <div style="position:absolute;top:.6rem;left:.6rem;">
                     @if($berita->published_at)
                         <span class="badge"
-                              style="background:rgba(16,185,129,.9);backdrop-filter:blur(4px);font-size:.72rem;padding:.3rem .7rem;">
+                              style="background:rgba(30,58,138,.9);backdrop-filter:blur(4px);font-size:.72rem;padding:.3rem .7rem;">
                             <i class="bi bi-check-circle me-1"></i>Published
                         </span>
                     @else
@@ -69,9 +69,9 @@
             {{-- Card Body --}}
             <div class="p-3">
                 <div class="d-flex align-items-center gap-2 mb-2">
-                    <div style="width:24px;height:24px;border-radius:6px;background:#e8f5e9;
+                    <div style="width:24px;height:24px;border-radius:6px;background:#eff6ff;
                                 display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-                        <i class="bi bi-person" style="font-size:.7rem;color:#2e7d32;"></i>
+                        <i class="bi bi-person" style="font-size:.7rem;color:#1e3a8a;"></i>
                     </div>
                     <small class="text-muted" style="font-size:.78rem;">{{ $berita->user->name ?? 'Admin' }}</small>
                     <small class="text-muted ms-auto" style="font-size:.75rem;">

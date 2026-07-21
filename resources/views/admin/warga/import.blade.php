@@ -28,7 +28,7 @@
     {{-- Upload Card --}}
     <div class="col-lg-7">
         <div class="form-card mb-4">
-            <h6 class="fw-700 mb-3" style="font-size:.95rem; color:var(--primary); border-bottom: 2px solid #e8f5e9; padding-bottom:.5rem;">
+            <h6 class="fw-700 mb-3" style="font-size:.95rem; color:var(--primary); border-bottom: 2px solid #eff6ff; padding-bottom:.5rem;">
                 <i class="bi bi-file-earmark-arrow-up me-1"></i> Unggah File Excel / CSV
             </h6>
             <form action="{{ route('admin.warga.import.process') }}" method="POST" enctype="multipart/form-data">
@@ -36,14 +36,14 @@
                 <div class="mb-4">
                     <label class="form-label fw-600">Pilih File (.xlsx, .xls, .csv)</label>
                     <div class="border rounded-3 p-4 text-center bg-light position-relative" style="border-style: dashed !important; border-width: 2px !important; border-color: #cbd5e1 !important;">
-                        <i class="bi bi-file-earmark-excel-fill text-success fs-1 mb-2 d-block"></i>
+                        <i class="bi bi-file-earmark-excel-fill text-primary fs-1 mb-2 d-block"></i>
                         <input type="file" name="file" accept=".xlsx,.xls,.csv" class="form-control" required style="cursor: pointer;">
                         <span class="text-muted d-block mt-2" style="font-size: .8rem;">Ukuran file maksimal 5MB. Pastikan file menggunakan template resmi.</span>
                     </div>
                 </div>
 
                 <div class="d-flex justify-content-between align-items-center">
-                    <a href="{{ route('admin.warga.template') }}" class="btn btn-outline-success d-flex align-items-center gap-2" style="border-radius: 8px;">
+                    <a href="{{ route('admin.warga.template') }}" class="btn btn-outline-primary d-flex align-items-center gap-2" style="border-radius: 8px;">
                         <i class="bi bi-download"></i> Unduh Template Excel (.xlsx)
                     </a>
                     <button type="submit" class="btn btn-primary-custom px-4">

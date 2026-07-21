@@ -31,7 +31,7 @@
         {{-- Identitas Desa --}}
         <div class="col-lg-8">
             <div class="form-card mb-4">
-                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #e8f5e9;padding-bottom:.75rem;">
+                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #eff6ff;padding-bottom:.75rem;">
                     <i class="bi bi-building me-2"></i>Identitas Desa
                 </h6>
                 <div class="row g-3">
@@ -89,7 +89,7 @@
 
             {{-- Sejarah Desa --}}
             <div class="form-card mb-4">
-                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #e8f5e9;padding-bottom:.75rem;">
+                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #eff6ff;padding-bottom:.75rem;">
                     <i class="bi bi-book me-2"></i>Sejarah Desa
                 </h6>
                 <textarea name="sejarah" class="form-control" rows="8"
@@ -101,13 +101,13 @@
         {{-- Logo + Aksi --}}
         <div class="col-lg-4">
             <div class="form-card mb-4">
-                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #e8f5e9;padding-bottom:.75rem;">
+                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #eff6ff;padding-bottom:.75rem;">
                     <i class="bi bi-image me-2"></i>Logo Desa
                 </h6>
                 @if($setting['logo'])
                     <div class="mb-3 text-center">
                         <img src="{{ asset('storage/' . $setting['logo']) }}" alt="Logo"
-                             style="max-width:120px;max-height:120px;object-fit:contain;border-radius:12px;border:2px solid #e8f5e9;padding:8px;">
+                             style="max-width:120px;max-height:120px;object-fit:contain;border-radius:12px;border:2px solid #eff6ff;padding:8px;">
                     </div>
                 @endif
                 <input type="file" name="logo" accept="image/*" class="form-control" id="logoInput">

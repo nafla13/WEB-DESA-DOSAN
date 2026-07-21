@@ -59,16 +59,16 @@
                 <div class="content-card h-100">
                     <div class="p-4">
                         <div class="d-flex align-items-center gap-3 mb-3">
-                            <div style="width:48px;height:48px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
+                            <div style="width:48px;height:48px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
                                         border-radius:14px;display:flex;align-items:center;justify-content:center;
                                         font-size:1.5rem;flex-shrink:0;">{{ $surat['icon'] }}</div>
-                            <div style="font-weight:700;color:#1a2e1a;font-size:.92rem;line-height:1.3;">{{ $surat['nama'] }}</div>
+                            <div style="font-weight:700;color:#0b192c;font-size:.92rem;line-height:1.3;">{{ $surat['nama'] }}</div>
                         </div>
-                        <p style="font-size:.83rem;color:#6b7280;line-height:1.65;margin-bottom:1rem;">
+                        <p style="font-size:.83rem;color:#64748b;line-height:1.65;margin-bottom:1rem;">
                             {{ $surat['desc'] }}
                         </p>
                         <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;
-                                    letter-spacing:.5px;color:#9ca3af;margin-bottom:.5rem;">Persyaratan:</div>
+                                    letter-spacing:.5px;color:#94a3b8;margin-bottom:.5rem;">Persyaratan:</div>
                         <ul style="font-size:.82rem;color:#374151;padding-left:1.1rem;margin:0;line-height:1.8;">
                             @foreach($surat['syarat'] as $s)
                             <li>{{ $s }}</li>
@@ -83,10 +83,10 @@
         {{-- Cara Pengajuan --}}
         <div class="content-card mb-5">
             <div class="d-flex align-items-center gap-3 px-4 py-3"
-                 style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
+                 style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
                             border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">🔄</div>
-                <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Cara Pengajuan Surat</h2>
+                <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">Cara Pengajuan Surat</h2>
             </div>
             <div class="p-4">
                 <div class="row g-3">

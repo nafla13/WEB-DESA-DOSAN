@@ -19,7 +19,7 @@
     {{-- Form Tambah Anggota --}}
     <div class="col-lg-4">
         <div class="form-card">
-            <h6 class="fw-700 mb-3 text-success" style="font-size:.95rem; border-bottom: 2px solid #e8f5e9; padding-bottom: .5rem;">
+            <h6 class="fw-700 mb-3 text-primary" style="font-size:.95rem; border-bottom: 2px solid #eff6ff; padding-bottom: .5rem;">
                 <i class="bi bi-plus-circle me-1"></i> Tambah Aparatur
             </h6>
             <form action="{{ route('admin.settings.struktur.store') }}" method="POST" enctype="multipart/form-data">
@@ -61,7 +61,7 @@
         <div class="table-card">
             <div class="px-3 py-3" style="border-bottom: 1px solid #f3f4f6;">
                 <h6 class="mb-0 fw-600" style="font-size:.9rem;">
-                    <i class="bi bi-diagram-3-fill me-2 text-success"></i>Daftar Aparatur Desa
+                    <i class="bi bi-diagram-3-fill me-2 text-primary"></i>Daftar Aparatur Desa
                 </h6>
             </div>
             <div class="table-responsive">
@@ -80,24 +80,24 @@
                             <tr>
                                 <td class="text-center fw-600">{{ $st->urutan }}</td>
                                 <td>
-                                    @if($st->foto)
-                                        <img src="{{ asset('storage/' . $st->foto) }}" alt="Foto"
-                                             style="width:48px;height:48px;object-fit:cover;border-radius:8px;border:1px solid #e8f5e9;">
-                                    @else
-                                        <div style="width:48px;height:48px;background:#e8f5e9;color:#2e7d32;border-radius:8px;
-                                                    display:flex;align-items:center;justify-content:center;font-size:1.2rem;">👤</div>
-                                    @endif
-                                </td>
-                                <td>
-                                    <div class="fw-600">{{ $st->nama }}</div>
-                                    @if($st->nip)
-                                        <small class="text-muted">NIP. {{ $st->nip }}</small>
-                                    @else
-                                        <small class="text-muted">-</small>
-                                    @endif
-                                </td>
-                                <td>
-                                    <span class="badge" style="background:#e8f5e9; color:#1b5e20;">{{ $st->jabatan }}</span>
+                                     @if($st->foto)
+                                         <img src="{{ asset('storage/' . $st->foto) }}" alt="Foto"
+                                              style="width:48px;height:48px;object-fit:cover;border-radius:8px;border:1px solid #eff6ff;">
+                                     @else
+                                         <div style="width:48px;height:48px;background:#eff6ff;color:#1e3a8a;border-radius:8px;
+                                                     display:flex;align-items:center;justify-content:center;font-size:1.2rem;">👤</div>
+                                     @endif
+                                 </td>
+                                 <td>
+                                     <div class="fw-600">{{ $st->nama }}</div>
+                                     @if($st->nip)
+                                         <small class="text-muted">NIP. {{ $st->nip }}</small>
+                                     @else
+                                         <small class="text-muted">-</small>
+                                     @endif
+                                 </td>
+                                 <td>
+                                     <span class="badge" style="background:#eff6ff; color:#1e3a8a;">{{ $st->jabatan }}</span>
                                 </td>
                                 <td>
                                     <div class="d-flex gap-1">

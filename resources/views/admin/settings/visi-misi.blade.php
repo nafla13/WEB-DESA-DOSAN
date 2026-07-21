@@ -10,7 +10,7 @@
     </div>
     <a href="{{ route('publik.profil') }}" target="_blank"
        class="btn btn-sm d-flex align-items-center gap-2"
-       style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;border-radius:8px;font-weight:600;">
+       style="background:#eff6ff;color:#1e3a8a;border:1px solid #bfdbfe;border-radius:8px;font-weight:600;">
         <i class="bi bi-eye"></i> Lihat Publik
     </a>
 </div>
@@ -29,10 +29,10 @@
 
             {{-- Visi --}}
             <div class="form-card mb-4">
-                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #e8f5e9;padding-bottom:.75rem;">
+                <h6 class="fw-700 mb-4" style="font-size:.95rem;color:var(--primary);border-bottom:2px solid #eff6ff;padding-bottom:.75rem;">
                     <i class="bi bi-eye-fill me-2"></i>Visi Desa
                 </h6>
-                <div class="mb-2 p-3 rounded-3" style="background:linear-gradient(90deg,#e8f5e9,#f1f8f1);border-left:4px solid #2e7d32;">
+                <div class="mb-2 p-3 rounded-3" style="background:linear-gradient(90deg,#eff6ff,#f8fafc);border-left:4px solid #1e3a8a;">
                     <small class="text-muted">Visi adalah cita-cita jangka panjang yang ingin dicapai desa.</small>
                 </div>
                 <textarea name="visi" class="form-control mt-3" rows="4"
@@ -43,13 +43,13 @@
             {{-- Misi --}}
             <div class="form-card">
                 <div class="d-flex align-items-center justify-content-between mb-4"
-                     style="border-bottom:2px solid #e8f5e9;padding-bottom:.75rem;">
+                     style="border-bottom:2px solid #eff6ff;padding-bottom:.75rem;">
                     <h6 class="fw-700 mb-0" style="font-size:.95rem;color:var(--primary);">
                         <i class="bi bi-list-check me-2"></i>Poin-Poin Misi
                     </h6>
                     <button type="button" id="addMisi"
                             class="btn btn-sm d-flex align-items-center gap-1"
-                            style="background:#e8f5e9;color:#2e7d32;border:none;border-radius:8px;font-weight:600;">
+                            style="background:#eff6ff;color:#1e3a8a;border:none;border-radius:8px;font-weight:600;">
                         <i class="bi bi-plus-lg"></i> Tambah Poin
                     </button>
                 </div>
@@ -58,7 +58,7 @@
                     @foreach($misi as $idx => $m)
                     <div class="misi-item d-flex gap-3 mb-3 align-items-start" data-index="{{ $idx }}">
                         <div class="d-flex align-items-center justify-content-center flex-shrink-0"
-                             style="width:32px;height:32px;background:linear-gradient(135deg,#2e7d32,#43a047);
+                             style="width:32px;height:32px;background:linear-gradient(135deg,#0b192c,#1e3a8a);
                                     border-radius:8px;color:#fff;font-size:.8rem;font-weight:800;margin-top:6px;">
                             {{ $idx + 1 }}
                         </div>
@@ -82,11 +82,11 @@
         {{-- Sidebar Aksi --}}
         <div class="col-lg-4">
             <div class="form-card mb-4"
-                 style="background:linear-gradient(135deg,#f8faf8,#f0fdf4);border:1px solid #e8f5e9;">
-                <h6 class="fw-700 mb-3" style="font-size:.9rem;color:#1b5e20;">
+                 style="background:linear-gradient(135deg,#f8fafc,#eff6ff);border:1px solid #bfdbfe;">
+                <h6 class="fw-700 mb-3" style="font-size:.9rem;color:#0b192c;">
                     <i class="bi bi-eye me-2"></i>Preview Visi
                 </h6>
-                <div class="p-3 rounded-3" style="background:#fff;border-left:3px solid #2e7d32;font-size:.85rem;font-style:italic;color:#374151;">
+                <div class="p-3 rounded-3" style="background:#fff;border-left:3px solid #1e3a8a;font-size:.85rem;font-style:italic;color:#374151;">
                     <div id="visiPreview">{{ $visi }}</div>
                 </div>
             </div>
@@ -94,7 +94,7 @@
             <div class="form-card mb-4">
                 <h6 class="fw-700 mb-2" style="font-size:.9rem;">Jumlah Poin Misi</h6>
                 <div class="d-flex align-items-center gap-2">
-                    <div style="width:48px;height:48px;background:linear-gradient(135deg,#2e7d32,#43a047);border-radius:12px;
+                    <div style="width:48px;height:48px;background:linear-gradient(135deg,#0b192c,#1e3a8a);border-radius:12px;
                                 display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;font-weight:900;">
                         <span id="misiCount">{{ count($misi) }}</span>
                     </div>
@@ -141,7 +141,7 @@ document.getElementById('addMisi')?.addEventListener('click', () => {
     div.className = 'misi-item d-flex gap-3 mb-3 align-items-start';
     div.innerHTML = `
         <div class="d-flex align-items-center justify-content-center flex-shrink-0"
-             style="width:32px;height:32px;background:linear-gradient(135deg,#2e7d32,#43a047);
+             style="width:32px;height:32px;background:linear-gradient(135deg,#0b192c,#1e3a8a);
                     border-radius:8px;color:#fff;font-size:.8rem;font-weight:800;margin-top:6px;">
             ${document.querySelectorAll('.misi-item').length + 1}
         </div>

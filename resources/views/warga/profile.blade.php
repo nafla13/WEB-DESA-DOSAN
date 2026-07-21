@@ -40,22 +40,22 @@
             {{-- Info Below --}}
             <div class="p-3">
                 <div class="d-flex align-items-center gap-2 mb-2">
-                    <span class="badge" style="background:#e8f5e9;color:#2e7d32;font-size:.8rem;padding:.4rem .8rem;">
+                    <span class="badge" style="background:#eff6ff;color:#1e3a8a;font-size:.8rem;padding:.4rem .8rem;">
                         <i class="bi bi-person-check me-1"></i>Warga Terdaftar
                     </span>
                 </div>
                 @if($warga)
-                <div style="font-size:.82rem;color:#6b7280;">
+                <div style="font-size:.82rem;color:#64748b;">
                     <div class="d-flex align-items-center gap-2 mb-1">
-                        <i class="bi bi-fingerprint text-success"></i>
+                        <i class="bi bi-fingerprint text-primary"></i>
                         <span><strong>NIK:</strong> {{ $warga->nik }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-2 mb-1">
-                        <i class="bi bi-geo-alt text-success"></i>
+                        <i class="bi bi-geo-alt text-primary"></i>
                         <span>{{ $warga->kartuKeluarga?->dusun ?? 'Desa Dosan' }}</span>
                     </div>
                     <div class="d-flex align-items-center gap-2">
-                        <i class="bi bi-cake text-success"></i>
+                        <i class="bi bi-cake text-primary"></i>
                         <span>{{ $warga->umur }} tahun</span>
                     </div>
                 </div>
@@ -72,8 +72,8 @@
                 <a href="{{ route('warga.dashboard') }}"
                    class="d-flex align-items-center gap-3 p-2 rounded-3 text-decoration-none"
                    style="transition:background .15s;color:#374151;"
-                   onmouseover="this.style.background='#f8faf8'" onmouseout="this.style.background=''">
-                    <i class="bi bi-house text-success" style="width:20px;text-align:center;"></i>
+                   onmouseover="this.style.background='#f8fafc'" onmouseout="this.style.background=''">
+                    <i class="bi bi-house text-primary" style="width:20px;text-align:center;"></i>
                     <span style="font-size:.875rem;">Dashboard</span>
                 </a>
                 <a href="{{ route('warga.surat.index') }}"
@@ -94,13 +94,13 @@
         <div class="form-card mb-4 p-0 overflow-hidden">
             {{-- Card Header --}}
             <div class="d-flex align-items-center gap-3 px-4 py-3"
-                 style="background:linear-gradient(90deg,#f8faf8,#fff);border-bottom:2px solid #e8f5e9;">
-                <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
-                            border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1b5e20;">
+                 style="background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:2px solid #eff6ff;">
+                <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
+                            border-radius:10px;display:flex;align-items:center;justify-content:center;color:#1e3a8a;">
                     <i class="bi bi-person-badge"></i>
                 </div>
-                <h6 class="mb-0 fw-700" style="color:#1a2e1a;">Data Kependudukan</h6>
-                <span class="badge ms-auto" style="background:#e8f5e9;color:#2e7d32;font-size:.75rem;">
+                <h6 class="mb-0 fw-700" style="color:#0b192c;">Data Kependudukan</h6>
+                <span class="badge ms-auto" style="background:#eff6ff;color:#1e3a8a;font-size:.75rem;">
                     <i class="bi bi-check-circle me-1"></i>Terverifikasi
                 </span>
             </div>
@@ -122,13 +122,13 @@
 
                     @foreach($fields as $field)
                     <div class="col-sm-6">
-                        <div style="background:#f8faf8;border-radius:10px;padding:.8rem;border:1px solid #eef2ee;">
-                            <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;
+                        <div style="background:#f8fafc;border-radius:10px;padding:.8rem;border:1px solid #e2e8f0;">
+                            <div style="font-size:.68rem;color:#64748b;text-transform:uppercase;
                                         letter-spacing:.6px;margin-bottom:.3rem;display:flex;align-items:center;gap:.35rem;">
-                                <i class="bi {{ $field['icon'] }}" style="color:#43a047;"></i>
+                                <i class="bi {{ $field['icon'] }}" style="color:#2563eb;"></i>
                                 {{ $field['label'] }}
                             </div>
-                            <div class="fw-600" style="color:#111827;font-size:.9rem;{{ ($field['mono'] ?? false) ? 'font-family:monospace;letter-spacing:.5px;' : '' }}">
+                            <div class="fw-600" style="color:#0b192c;font-size:.9rem;{{ ($field['mono'] ?? false) ? 'font-family:monospace;letter-spacing:.5px;' : '' }}">
                                 {{ $field['value'] }}
                             </div>
                         </div>
@@ -138,16 +138,16 @@
                     {{-- KK Section --}}
                     @if($warga->kartuKeluarga)
                     <div class="col-12">
-                        <div style="background:linear-gradient(90deg,#e8f5e9,#f1f8f1);
-                                    border-radius:10px;padding:.9rem;border:1px solid #c8e6c9;">
-                            <div style="font-size:.68rem;color:#9ca3af;text-transform:uppercase;
+                        <div style="background:linear-gradient(90deg,#eff6ff,#f8fafc);
+                                    border-radius:10px;padding:.9rem;border:1px solid #bfdbfe;">
+                            <div style="font-size:.68rem;color:#64748b;text-transform:uppercase;
                                         letter-spacing:.6px;margin-bottom:.5rem;display:flex;align-items:center;gap:.35rem;">
-                                <i class="bi bi-house-door" style="color:#2e7d32;"></i>Kartu Keluarga
+                                <i class="bi bi-house-door" style="color:#1e3a8a;"></i>Kartu Keluarga
                             </div>
                             <div class="row g-2">
                                 <div class="col-sm-4">
-                                    <div style="font-size:.7rem;color:#6b7280;">No. KK</div>
-                                    <div class="fw-700" style="font-family:monospace;font-size:.85rem;color:#1b5e20;">{{ $warga->kartuKeluarga->no_kk }}</div>
+                                    <div style="font-size:.7rem;color:#64748b;">No. KK</div>
+                                    <div class="fw-700" style="font-family:monospace;font-size:.85rem;color:#1e3a8a;">{{ $warga->kartuKeluarga->no_kk }}</div>
                                 </div>
                                 <div class="col-sm-4">
                                     <div style="font-size:.7rem;color:#6b7280;">Kepala Keluarga</div>

@@ -92,7 +92,7 @@
                             <div class="col-12">
                                 <div class="d-flex align-items-start gap-3"
                                      style="padding:.65rem .85rem;background:#f8faf8;border-radius:10px;">
-                                    <span style="width:24px;height:24px;background:linear-gradient(135deg,#2e7d32,#43a047);
+                                    <span style="width:24px;height:24px;background:linear-gradient(135deg,#0b192c,#1e3a8a);
                                                  color:#fff;border-radius:6px;display:flex;align-items:center;
                                                  justify-content:center;font-size:.72rem;font-weight:800;flex-shrink:0;">
                                         {{ $i+1 }}
@@ -123,18 +123,18 @@
                             <div class="row g-4 justify-content-center">
                                 @foreach($strukturs as $st)
                                     <div class="col-sm-6 col-md-4">
-                                        <div class="text-center p-3 rounded-4 shadow-sm h-100" style="background:#fff; border: 1px solid #e8f5e9; transition: transform .2s; border-radius:16px;">
+                                        <div class="text-center p-3 rounded-4 shadow-sm h-100" style="background:#fff; border: 1px solid #eff6ff; transition: transform .2s; border-radius:16px;">
                                             <div class="mb-3 position-relative d-inline-block">
                                                 @if($st->foto)
                                                     <img src="{{ asset('storage/' . $st->foto) }}" alt="{{ $st->nama }}"
-                                                         style="width:110px; height:110px; object-fit:cover; border-radius:50%; border: 3px solid #2e7d32; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                                                         style="width:110px; height:110px; object-fit:cover; border-radius:50%; border: 3px solid #1e3a8a; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
                                                 @else
-                                                    <div style="width:110px; height:110px; background:linear-gradient(135deg,#e8f5e9,#c8e6c9); color:#1b5e20; border-radius:50%; border:3px solid #2e7d32;
+                                                    <div style="width:110px; height:110px; background:linear-gradient(135deg,#eff6ff,#dbeafe); color:#1e3a8a; border-radius:50%; border:3px solid #1e3a8a;
                                                                 display:flex; align-items:center; justify-content:center; font-size:2.5rem; margin:auto; box-shadow:0 4px 10px rgba(0,0,0,0.1);">👤</div>
                                                 @endif
                                             </div>
                                             <h6 class="fw-800 text-dark mb-1" style="font-size: .95rem;">{{ $st->nama }}</h6>
-                                            <div style="font-size: .75rem; font-weight:700; color:#2e7d32; text-transform:uppercase; letter-spacing:.5px; margin-bottom:.5rem;">{{ $st->jabatan }}</div>
+                                            <div style="font-size: .75rem; font-weight:700; color:#1e3a8a; text-transform:uppercase; letter-spacing:.5px; margin-bottom:.5rem;">{{ $st->jabatan }}</div>
                                             @if($st->nip)
                                                 <div class="text-muted" style="font-size: .75rem;">NIP. {{ $st->nip }}</div>
                                             @endif
@@ -149,9 +149,9 @@
 
                             {{-- Level 0: PENGHULU --}}
                             <div style="display:flex;justify-content:center;">
-                                <div style="background:linear-gradient(135deg,#1b5e20,#2e7d32);border-radius:14px;
+                                <div style="background:linear-gradient(135deg,#070f1e,#0b192c,#1e3a8a);border-radius:14px;
                                             padding:1rem 2.5rem;text-align:center;color:#fff;min-width:210px;
-                                            box-shadow:0 4px 15px rgba(30,94,32,.25);">
+                                            box-shadow:0 4px 15px rgba(11,25,44,.25);">
                                     <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;
                                                 letter-spacing:1px;opacity:.8;margin-bottom:.3rem;">Penghulu</div>
                                     <div style="font-size:1rem;font-weight:800;">ZAMRI, S. Ag</div>
@@ -160,13 +160,13 @@
 
                             {{-- Garis turun dari Penghulu --}}
                             <div style="display:flex;justify-content:center;height:28px;">
-                                <div style="width:3px;background:#1b5e20;height:100%;"></div>
+                                <div style="width:3px;background:#1e3a8a;height:100%;"></div>
                             </div>
 
                             {{-- Cabang horizontal: kiri menuju JT group, kanan menuju Kerani --}}
                             <div style="display:flex;height:28px;margin:0 12px;">
-                                <div style="flex:58;border-top:3px solid #1b5e20;border-left:3px solid #1b5e20;height:100%;"></div>
-                                <div style="flex:42;border-top:3px solid #1b5e20;border-right:3px solid #1b5e20;height:100%;"></div>
+                                <div style="flex:58;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
+                                <div style="flex:42;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
                             </div>
 
                             {{-- Level 1: [Juru Tulis I II III] | [Kerani + Kaur] --}}
@@ -174,12 +174,11 @@
 
                                 {{-- KIRI: Juru Tulis group --}}
                                 <div style="flex:58;display:flex;flex-direction:column;align-items:center;">
-
                                     {{-- Horizontal + drop untuk 3 JT --}}
                                     <div style="display:flex;width:90%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-left:3px solid #2e7d32;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #2e7d32;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-right:3px solid #2e7d32;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
                                     </div>
 
                                     {{-- Juru Tulis boxes --}}
@@ -192,27 +191,27 @@
                                     @endphp
                                     <div style="display:flex;gap:8px;width:100%;">
                                         @foreach($juruTulis as $jt)
-                                        <div style="flex:1;background:#e8f5e9;border-radius:10px;padding:.75rem .5rem;
-                                                    text-align:center;border:2px solid #a5d6a7;">
-                                            <div style="font-size:.63rem;color:#2e7d32;font-weight:700;
+                                        <div style="flex:1;background:#eff6ff;border-radius:10px;padding:.75rem .5rem;
+                                                    text-align:center;border:2px solid #bfdbfe;">
+                                            <div style="font-size:.63rem;color:#1e3a8a;font-weight:700;
                                                         text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">
                                                 Juru Tulis {{ $jt['no'] }}
                                             </div>
-                                            <div style="font-size:.78rem;font-weight:800;color:#1a2e1a;">{{ $jt['nama'] }}</div>
+                                            <div style="font-size:.78rem;font-weight:800;color:#0b192c;">{{ $jt['nama'] }}</div>
                                         </div>
                                         @endforeach
                                     </div>
 
                                     {{-- Garis turun ke Kepala Dusun --}}
                                     <div style="display:flex;justify-content:center;height:28px;width:100%;">
-                                        <div style="width:3px;background:#2e7d32;height:100%;"></div>
+                                        <div style="width:3px;background:#1e3a8a;height:100%;"></div>
                                     </div>
 
                                     {{-- Horizontal + drop untuk 3 Kadus --}}
                                     <div style="display:flex;width:90%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-left:3px solid #2e7d32;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #2e7d32;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-right:3px solid #2e7d32;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
                                     </div>
 
                                     {{-- Kepala Dusun boxes --}}
@@ -232,7 +231,7 @@
                                                         text-transform:uppercase;letter-spacing:.5px;margin-bottom:.25rem;">
                                                 Kepala Dusun {{ $kd['no'] }}
                                             </div>
-                                            <div style="font-size:.76rem;font-weight:800;color:#1a2e1a;">{{ $kd['nama'] }}</div>
+                                            <div style="font-size:.76rem;font-weight:800;color:#0b192c;">{{ $kd['nama'] }}</div>
                                         </div>
                                         @endforeach
                                     </div>
@@ -243,20 +242,20 @@
                                 <div style="flex:42;display:flex;flex-direction:column;align-items:center;">
 
                                     {{-- Kerani box --}}
-                                    <div style="width:100%;background:linear-gradient(135deg,#e8f5e9,#f1f8f1);border-radius:12px;
-                                                padding:.85rem 1rem;text-align:center;border:2px solid #a5d6a7;">
-                                        <div style="font-size:.65rem;color:#2e7d32;font-weight:700;
+                                    <div style="width:100%;background:linear-gradient(135deg,#eff6ff,#f8fafc);border-radius:12px;
+                                                padding:.85rem 1rem;text-align:center;border:2px solid #bfdbfe;">
+                                        <div style="font-size:.65rem;color:#1e3a8a;font-weight:700;
                                                     text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Kerani</div>
-                                        <div style="font-size:.92rem;font-weight:800;color:#1a2e1a;">SYUFNO SUSILO. M</div>
+                                        <div style="font-size:.92rem;font-weight:800;color:#0b192c;">SYUFNO SUSILO. M</div>
                                     </div>
 
                                     {{-- Garis turun dari Kerani --}}
-                                    <div style="width:3px;height:28px;background:#2e7d32;"></div>
+                                    <div style="width:3px;height:28px;background:#1e3a8a;"></div>
 
                                     {{-- Horizontal + drop untuk 2 Kaur --}}
                                     <div style="display:flex;width:80%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-left:3px solid #2e7d32;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #2e7d32;border-right:3px solid #2e7d32;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
+                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
                                     </div>
 
                                      {{-- Kaur boxes --}}
@@ -298,9 +297,9 @@
 
                 {{-- Statistik --}}
                 <div class="content-card mb-3">
-                    <div class="px-4 py-3" style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">
-                            <i class="bi bi-bar-chart-fill me-2 text-success"></i>Data Kependudukan
+                    <div class="px-4 py-3" style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">
+                            <i class="bi bi-bar-chart-fill me-2 text-primary"></i>Data Kependudukan
                         </h2>
                     </div>
                     <div class="p-4">
@@ -328,9 +327,9 @@
 
                 {{-- Info Desa --}}
                 <div class="content-card mb-3">
-                    <div class="px-4 py-3" style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">
-                            <i class="bi bi-info-circle me-2 text-success"></i>Identitas Desa
+                    <div class="px-4 py-3" style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">
+                            <i class="bi bi-info-circle me-2 text-primary"></i>Identitas Desa
                         </h2>
                     </div>
                     <div class="p-3">
@@ -347,16 +346,16 @@
                         @endphp
                         @foreach($identitas as $id)
                         <div class="d-flex align-items-center justify-content-between py-2"
-                             style="border-bottom:1px solid #f0f4f0;font-size:.85rem;">
-                            <span style="color:#6b7280;">{{ $id['label'] }}</span>
-                            <span style="font-weight:600;color:#1a2e1a;">{{ $id['value'] }}</span>
+                             style="border-bottom:1px solid #f1f5f9;font-size:.85rem;">
+                            <span style="color:#64748b;">{{ $id['label'] }}</span>
+                            <span style="font-weight:600;color:#0b192c;">{{ $id['value'] }}</span>
                         </div>
                         @endforeach
                     </div>
                 </div>
 
                 {{-- CTA Layanan --}}
-                <div style="background:linear-gradient(135deg,#1b5e20,#2e7d32);border-radius:16px;
+                <div style="background:linear-gradient(135deg,#070f1e,#0b192c,#1e3a8a);border-radius:16px;
                             padding:1.5rem;text-align:center;color:#fff;">
                     <div style="font-size:2rem;margin-bottom:.75rem;">📋</div>
                     <div style="font-weight:700;margin-bottom:.4rem;">Butuh Layanan Desa?</div>
@@ -364,7 +363,7 @@
                         Ajukan surat keterangan secara online
                     </div>
                     <a href="{{ route('publik.layanan') }}"
-                       style="background:#fff;color:#1b5e20;padding:.55rem 1.25rem;border-radius:8px;
+                       style="background:#fff;color:#0b192c;padding:.55rem 1.25rem;border-radius:8px;
                               font-weight:700;font-size:.85rem;text-decoration:none;display:inline-block;">
                         Lihat Layanan →
                     </a>
