@@ -19,7 +19,7 @@
             </div>
             <h5 class="fw-700">{{ $warga->nama_lengkap }}</h5>
             <p class="text-muted mb-1"><code>{{ $warga->nik }}</code></p>
-            <span class="badge bg-success">{{ $warga->status_perkawinan }}</span>
+            <span class="badge bg-primary">{{ $warga->status_perkawinan }}</span>
             <hr>
             <div class="text-start">
                 <div class="d-flex justify-content-between py-1 border-bottom" style="font-size:.85rem;">

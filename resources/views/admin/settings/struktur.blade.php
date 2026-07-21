@@ -121,7 +121,7 @@
                             <div class="modal fade" id="editModal{{ $st->id }}" tabindex="-1" aria-hidden="true">
                                 <div class="modal-dialog modal-dialog-centered">
                                     <div class="modal-content" style="border-radius: 16px; border: none; overflow: hidden;">
-                                        <div class="modal-header bg-success text-white">
+                                        <div class="modal-header bg-primary text-white">
                                             <h5 class="modal-title fw-600">Edit Aparatur</h5>
                                             <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                                         </div>
@@ -152,7 +152,7 @@
                                             </div>
                                             <div class="modal-footer bg-light">
                                                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
-                                                <button type="submit" class="btn btn-success">Simpan Perubahan</button>
+                                                <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
                                             </div>
                                         </form>
                                     </div>
