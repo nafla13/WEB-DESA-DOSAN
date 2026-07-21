@@ -115,7 +115,7 @@ class DatabaseSeeder extends Seeder
 
         // ─── Warga User Account ───────────────────────────────────
         $wargaUser = User::create([
-            'name'              => 'Budi Santoso',
+            'name'              => 'Warga Desa Dosan',
             'email'             => 'warga@dosan.desa.id',
             'password'          => Hash::make('password'),
             'role'              => 'warga',
