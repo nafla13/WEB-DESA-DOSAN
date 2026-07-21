@@ -143,147 +143,240 @@
                                 @endforeach
                             </div>
                         @else
-                            {{-- ORG CHART — solid border connectors --}}
-                            <div style="overflow-x:auto;">
-                            <div style="min-width:560px;">
+                            {{-- EXACT OFFICIAL ORG CHART (BERDASARKAN BAGAN RESMI DESA DOSAN) --}}
+                            <style>
+                                .dosan-org-box {
+                                    border: 1.5px solid #1e3a8a;
+                                    background: #ffffff;
+                                    text-align: center;
+                                    border-radius: 4px;
+                                    box-shadow: 0 2px 6px rgba(11,25,44,0.06);
+                                    overflow: hidden;
+                                    transition: transform 0.15s, box-shadow 0.15s;
+                                }
+                                .dosan-org-box:hover {
+                                    transform: translateY(-2px);
+                                    box-shadow: 0 4px 12px rgba(30,58,138,0.15);
+                                }
+                                .dosan-org-header {
+                                    font-size: 0.65rem;
+                                    font-weight: 800;
+                                    text-transform: uppercase;
+                                    letter-spacing: 0.5px;
+                                    color: #1e3a8a;
+                                    padding: 5px 6px;
+                                    border-bottom: 1.5px solid #1e3a8a;
+                                    background: #eff6ff;
+                                    line-height: 1.2;
+                                }
+                                .dosan-org-body {
+                                    font-size: 0.74rem;
+                                    font-weight: 800;
+                                    color: #0b192c;
+                                    padding: 7px 8px;
+                                    background: #ffffff;
+                                    line-height: 1.25;
+                                    min-height: 32px;
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                }
+                                .v-line {
+                                    width: 2px;
+                                    background: #1e3a8a;
+                                }
+                            </style>
 
-                            {{-- Level 0: PENGHULU --}}
-                            <div style="display:flex;justify-content:center;">
-                                <div style="background:linear-gradient(135deg,#070f1e,#0b192c,#1e3a8a);border-radius:14px;
-                                            padding:1rem 2.5rem;text-align:center;color:#fff;min-width:210px;
-                                            box-shadow:0 4px 15px rgba(11,25,44,.25);">
-                                    <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;
-                                                letter-spacing:1px;opacity:.8;margin-bottom:.3rem;">Penghulu</div>
-                                    <div style="font-size:1rem;font-weight:800;">ZAMRI, S. Ag</div>
-                                </div>
-                            </div>
+                            <div style="overflow-x: auto; padding: 10px 0;">
+                                <div style="min-width: 820px; padding: 15px; background: #ffffff;">
 
-                            {{-- Garis turun dari Penghulu --}}
-                            <div style="display:flex;justify-content:center;height:28px;">
-                                <div style="width:3px;background:#1e3a8a;height:100%;"></div>
-                            </div>
-
-                            {{-- Cabang horizontal: kiri menuju JT group, kanan menuju Kerani --}}
-                            <div style="display:flex;height:28px;margin:0 12px;">
-                                <div style="flex:58;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
-                                <div style="flex:42;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
-                            </div>
-
-                            {{-- Level 1: [Juru Tulis I II III] | [Kerani + Kaur] --}}
-                            <div style="display:flex;gap:16px;align-items:flex-start;padding:0 8px;">
-
-                                {{-- KIRI: Juru Tulis group --}}
-                                <div style="flex:58;display:flex;flex-direction:column;align-items:center;">
-                                    {{-- Horizontal + drop untuk 3 JT --}}
-                                    <div style="display:flex;width:90%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
-                                    </div>
-
-                                    {{-- Juru Tulis boxes --}}
-                                    @php
-                                        $juruTulis = [
-                                            ['no' => 'I',   'nama' => 'YUSMIDAR'],
-                                            ['no' => 'II',  'nama' => 'JUFRIZAL'],
-                                            ['no' => 'III', 'nama' => 'M. ANIZAR'],
-                                        ];
-                                    @endphp
-                                    <div style="display:flex;gap:8px;width:100%;">
-                                        @foreach($juruTulis as $jt)
-                                        <div style="flex:1;background:#eff6ff;border-radius:10px;padding:.75rem .5rem;
-                                                    text-align:center;border:2px solid #bfdbfe;">
-                                            <div style="font-size:.63rem;color:#1e3a8a;font-weight:700;
-                                                        text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">
-                                                Juru Tulis {{ $jt['no'] }}
-                                            </div>
-                                            <div style="font-size:.78rem;font-weight:800;color:#0b192c;">{{ $jt['nama'] }}</div>
+                                    <!-- 1. PENGHULU -->
+                                    <div style="display:flex; justify-content:center;">
+                                        <div class="dosan-org-box" style="width: 200px;">
+                                            <div class="dosan-org-header" style="background:#0b192c; color:#fff; border-bottom-color:#0b192c;">PENGHULU</div>
+                                            <div class="dosan-org-body" style="font-size:.85rem; font-weight:800;">ZAMRI, S. Ag</div>
                                         </div>
-                                        @endforeach
                                     </div>
 
-                                    {{-- Garis turun ke Kepala Dusun --}}
-                                    <div style="display:flex;justify-content:center;height:28px;width:100%;">
-                                        <div style="width:3px;background:#1e3a8a;height:100%;"></div>
+                                    <!-- Line down from Penghulu -->
+                                    <div style="display:flex; justify-content:center;">
+                                        <div class="v-line" style="height: 24px;"></div>
                                     </div>
 
-                                    {{-- Horizontal + drop untuk 3 Kadus --}}
-                                    <div style="display:flex;width:90%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
+                                    <!-- Top distribution bar: Left to Juru Tulis & Dusun, Right to Kerani -->
+                                    <div style="display:flex; margin: 0 90px;">
+                                        <div style="flex: 1.3; border-top: 2px solid #1e3a8a; border-left: 2px solid #1e3a8a; height: 20px;"></div>
+                                        <div style="flex: 1; border-top: 2px solid #1e3a8a; border-right: 2px solid #1e3a8a; height: 20px;"></div>
                                     </div>
 
-                                    {{-- Kepala Dusun boxes --}}
-                                    @php
-                                        $kadus = [
-                                            ['no' => '01',  'nama' => 'FITRAH'],
-                                            ['no' => '02',  'nama' => 'SUBRANTAS'],
-                                            ['no' => '03',  'nama' => 'SAMSUL BAHRI, S. Sos'],
-                                        ];
-                                    @endphp
-                                    <div style="display:flex;gap:8px;width:100%;">
-                                        @foreach($kadus as $kd)
-                                        <div style="flex:1;background:linear-gradient(135deg,#e3f2fd,#f0f8ff);border-radius:10px;
-                                                    padding:.75rem .5rem;text-align:center;border:2px solid #90caf9;">
-                                            <div style="font-size:1.1rem;margin-bottom:.3rem;">🏘️</div>
-                                            <div style="font-size:.63rem;color:#1565c0;font-weight:700;
-                                                        text-transform:uppercase;letter-spacing:.5px;margin-bottom:.25rem;">
-                                                Kepala Dusun {{ $kd['no'] }}
+                                    <!-- Row: Left Juru Tulis group | Right Kerani group -->
+                                    <div style="display:flex; gap: 20px; align-items: flex-start;">
+
+                                        <!-- LEFT: Juru Tulis Group -->
+                                        <div style="flex: 1.3; display:flex; flex-direction:column; align-items:center;">
+                                            <!-- 3 Juru Tulis horizontal connector -->
+                                            <div style="display:flex; width:100%; height:20px;">
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:100%;"></div>
                                             </div>
-                                            <div style="font-size:.76rem;font-weight:800;color:#0b192c;">{{ $kd['nama'] }}</div>
+                                            <!-- 3 Juru Tulis Boxes -->
+                                            <div style="display:flex; gap: 8px; width:100%;">
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">JURU TULIS I</div>
+                                                    <div class="dosan-org-body">YUSMIDAR</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">JURU TULIS II</div>
+                                                    <div class="dosan-org-body">JUFRIZAL</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">JURU TULIS III</div>
+                                                    <div class="dosan-org-body">M. ANIZAR</div>
+                                                </div>
+                                            </div>
                                         </div>
-                                        @endforeach
+
+                                        <!-- RIGHT: Kerani & Kaur Group -->
+                                        <div style="flex: 1; display:flex; flex-direction:column; align-items:center;">
+                                            <!-- Kerani Box -->
+                                            <div class="dosan-org-box" style="width: 170px;">
+                                                <div class="dosan-org-header">KERANI</div>
+                                                <div class="dosan-org-body">SYUFNO SUSILO. M</div>
+                                            </div>
+                                            <!-- Line down from Kerani -->
+                                            <div class="v-line" style="height: 20px;"></div>
+                                            <!-- 2 Kaur connector -->
+                                            <div style="display:flex; width:80%; height:20px;">
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:100%;"></div>
+                                            </div>
+                                            <!-- 2 Kaur Boxes -->
+                                            <div style="display:flex; gap: 8px; width:100%;">
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KAUR KEUANGAN</div>
+                                                    <div class="dosan-org-body">NUR AFNI, S. I. P</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KAUR PERENCANAAN</div>
+                                                    <div class="dosan-org-body">IRWAN SALEH, NST</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Central Trunk Extension Down from Penghulu to Dusun Level -->
+                                    <div style="display:flex; justify-content:center; margin-top: -15px;">
+                                        <div class="v-line" style="height: 45px;"></div>
+                                    </div>
+
+                                    <!-- 3 Dusun Horizontal Distribution Line -->
+                                    <div style="display:flex; margin: 0 110px;">
+                                        <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:20px;"></div>
+                                        <div style="flex:1; border-top:2px solid #1e3a8a; height:20px;"></div>
+                                        <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:20px;"></div>
+                                    </div>
+
+                                    <!-- 3 Dusun Columns (Dusun 01, Dusun 02, Dusun 03) -->
+                                    <div style="display:flex; gap: 15px;">
+
+                                        <!-- DUSUN 01 COLUMN -->
+                                        <div style="flex:1; display:flex; flex-direction:column; align-items:center;">
+                                            <!-- Kadus 01 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KEPALA DUSUN 01</div>
+                                                <div class="dosan-org-body">FITRAH</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RK 01 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KETUA RK 01</div>
+                                                <div class="dosan-org-body">BURHAN</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RT 01 & RT 02 Split -->
+                                            <div style="display:flex; width:80%; height:18px;">
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:100%;"></div>
+                                            </div>
+                                            <div style="display:flex; gap:6px; width:100%;">
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 01</div>
+                                                    <div class="dosan-org-body">AFRIZON AZUAR</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 02</div>
+                                                    <div class="dosan-org-body">DAHARI SIREGAR</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- DUSUN 02 COLUMN -->
+                                        <div style="flex:1; display:flex; flex-direction:column; align-items:center;">
+                                            <!-- Kadus 02 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KEPALA DUSUN 02</div>
+                                                <div class="dosan-org-body">SUBRANTAS</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RK 02 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KETUA RK 02</div>
+                                                <div class="dosan-org-body">ASRIL</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RT 03 & RT 04 Split -->
+                                            <div style="display:flex; width:80%; height:18px;">
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:100%;"></div>
+                                            </div>
+                                            <div style="display:flex; gap:6px; width:100%;">
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 03</div>
+                                                    <div class="dosan-org-body">HERMAWAN</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 04</div>
+                                                    <div class="dosan-org-body">NASR HERU S</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- DUSUN 03 COLUMN -->
+                                        <div style="flex:1; display:flex; flex-direction:column; align-items:center;">
+                                            <!-- Kadus 03 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KEPALA DUSUN 03</div>
+                                                <div class="dosan-org-body" style="font-size:.68rem;">SAMSUL BAHRI, S. Sos</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RK 03 -->
+                                            <div class="dosan-org-box" style="width: 150px;">
+                                                <div class="dosan-org-header">KETUA RK 03</div>
+                                                <div class="dosan-org-body">SAMSUL BAHRI K</div>
+                                            </div>
+                                            <div class="v-line" style="height: 18px;"></div>
+                                            <!-- RT 05 & RT 06 Split -->
+                                            <div style="display:flex; width:80%; height:18px;">
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-left:2px solid #1e3a8a; height:100%;"></div>
+                                                <div style="flex:1; border-top:2px solid #1e3a8a; border-right:2px solid #1e3a8a; height:100%;"></div>
+                                            </div>
+                                            <div style="display:flex; gap:6px; width:100%;">
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 05</div>
+                                                    <div class="dosan-org-body">GUNANTA</div>
+                                                </div>
+                                                <div class="dosan-org-box" style="flex:1;">
+                                                    <div class="dosan-org-header">KETUA RT 06</div>
+                                                    <div class="dosan-org-body">SADIKIN</div>
+                                                </div>
+                                            </div>
+                                        </div>
+
                                     </div>
 
                                 </div>
-
-                                {{-- KANAN: Kerani + Kaur --}}
-                                <div style="flex:42;display:flex;flex-direction:column;align-items:center;">
-
-                                    {{-- Kerani box --}}
-                                    <div style="width:100%;background:linear-gradient(135deg,#eff6ff,#f8fafc);border-radius:12px;
-                                                padding:.85rem 1rem;text-align:center;border:2px solid #bfdbfe;">
-                                        <div style="font-size:.65rem;color:#1e3a8a;font-weight:700;
-                                                    text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem;">Kerani</div>
-                                        <div style="font-size:.92rem;font-weight:800;color:#0b192c;">SYUFNO SUSILO. M</div>
-                                    </div>
-
-                                    {{-- Garis turun dari Kerani --}}
-                                    <div style="width:3px;height:28px;background:#1e3a8a;"></div>
-
-                                    {{-- Horizontal + drop untuk 2 Kaur --}}
-                                    <div style="display:flex;width:80%;height:28px;">
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-left:3px solid #1e3a8a;height:100%;"></div>
-                                        <div style="flex:1;border-top:3px solid #1e3a8a;border-right:3px solid #1e3a8a;height:100%;"></div>
-                                    </div>
-
-                                     {{-- Kaur boxes --}}
-                                     @php
-                                         $kaur = [
-                                             ['jabatan' => 'Kaur Keuangan',    'nama' => 'NUR AFNI, S. I. P', 'icon' => '💰'],
-                                             ['jabatan' => 'Kaur Perencanaan', 'nama' => 'IRWAN SALEH, NST',   'icon' => '📊'],
-                                         ];
-                                     @endphp
-                                     <div style="display:flex;gap:8px;width:100%;">
-                                         @foreach($kaur as $k)
-                                         <div style="flex:1;background:#fff8e1;border-radius:10px;padding:.75rem .4rem;
-                                                     text-align:center;border:2px solid #ffe082;">
-                                             <div style="font-size:.95rem;margin-bottom:.2rem;">{{ $k['icon'] }}</div>
-                                             <div style="font-size:.58rem;color:#f57f17;font-weight:700;
-                                                         text-transform:uppercase;letter-spacing:.4px;margin-bottom:.2rem;">
-                                                 {{ $k['jabatan'] }}
-                                             </div>
-                                             <div style="font-size:.74rem;font-weight:800;color:#1a2e1a;">{{ $k['nama'] }}</div>
-                                         </div>
-                                         @endforeach
-                                     </div>
-
-                                 </div>
-
-                            </div>
-
-                            </div>
                             </div>
                         @endif
 
