@@ -37,12 +37,20 @@ php artisan storage:link --no-interaction || true
 # Generate APP_KEY if empty or default
 php artisan key:generate --force || true
 
-# Auto migrate & seed database
+# Auto migrate database
 echo "Running database migrations..."
 php artisan migrate --force --no-interaction || true
 
-echo "Seeding database..."
-php artisan db:seed --force --no-interaction || true
+# Seed database only if admin user does not exist yet (prevent duplicate seed on every deploy)
+echo "Checking if seed is needed..."
+ADMIN_EXISTS=$(php artisan tinker --execute="echo App\Models\User::where('email','admin@dosan.desa.id')->count();" 2>/dev/null | tail -1 | tr -d '[:space:]')
+
+if [ "$ADMIN_EXISTS" = "0" ] || [ -z "$ADMIN_EXISTS" ]; then
+    echo "Seeding database..."
+    php artisan db:seed --force --no-interaction || true
+else
+    echo "Database already seeded, skipping."
+fi
 
 # Optimization caches
 php artisan config:cache || true
