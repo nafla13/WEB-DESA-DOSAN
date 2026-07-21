@@ -18,6 +18,10 @@
             --navy-light: #eff6ff;
             --navy-pale:  #f8fafc;
             --gold: #f59e0b;
+            --g1: #070f1e;
+            --g2: #0b192c;
+            --g3: #1e3a8a;
+            --g4: #2563eb;
         }
         * { font-family: 'Inter', sans-serif; box-sizing: border-box; }
         body { background: #f8fafc; margin: 0; }
