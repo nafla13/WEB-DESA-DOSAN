@@ -7,7 +7,6 @@ use App\Models\Berita;
 use App\Models\KartuKeluarga;
 use App\Models\PengajuanSurat;
 use App\Models\Warga;
-use Illuminate\Support\Facades\DB;
 
 class DashboardController extends Controller
 {
@@ -52,27 +51,32 @@ class DashboardController extends Controller
             ->take(5)
             ->get();
 
-        // Tren surat 6 bulan terakhir
-        // Gunakan format tanggal yang kompatibel dengan MySQL dan SQLite
-        $driver     = DB::getDriverName();
-        $dateFormat = $driver === 'sqlite'
-            ? "strftime('%Y-%m', created_at) as bulan"
-            : "DATE_FORMAT(created_at, '%Y-%m') as bulan";
+        // Tren surat 6 bulan terakhir — menggunakan PHP untuk kompatibilitas
+        // SQLite dan MySQL (menghindari DATE_FORMAT / strftime incompatibility)
+        $startDate = now()->subMonths(5)->startOfMonth();
 
-        $suratTrend = PengajuanSurat::selectRaw("{$dateFormat}, COUNT(*) as total")
-            ->where('created_at', '>=', now()->subMonths(5)->startOfMonth())
-            ->groupBy('bulan')
-            ->orderBy('bulan')
-            ->pluck('total', 'bulan');
+        $allSurats = PengajuanSurat::where('created_at', '>=', $startDate)
+            ->get(['created_at']);
 
-        // Isi bulan yang kosong
+        // Build trend by grouping in PHP (100% cross-database compatible)
         $trendLabels = [];
         $trendData   = [];
+        $trendMap    = [];
+
         for ($i = 5; $i >= 0; $i--) {
-            $key = now()->subMonths($i)->format('Y-m');
+            $month = now()->subMonths($i)->format('Y-m');
             $trendLabels[] = now()->subMonths($i)->isoFormat('MMM Y');
-            $trendData[]   = $suratTrend[$key] ?? 0;
+            $trendMap[$month] = 0;
         }
+
+        foreach ($allSurats as $surat) {
+            $month = $surat->created_at->format('Y-m');
+            if (array_key_exists($month, $trendMap)) {
+                $trendMap[$month]++;
+            }
+        }
+
+        $trendData = array_values($trendMap);
 
         return view('admin.dashboard', compact(
             'stats',
@@ -84,4 +88,3 @@ class DashboardController extends Controller
         ));
     }
 }
-
