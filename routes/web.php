@@ -1,11 +1,13 @@
 <?php
 
+use App\Http\Controllers\Admin\AdminProfileController;
 use App\Http\Controllers\Admin\BeritaController as AdminBeritaController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 use App\Http\Controllers\Admin\DesaSettingController;
 use App\Http\Controllers\Admin\KartuKeluargaController;
 use App\Http\Controllers\Admin\PengajuanSuratController as AdminPengajuanSuratController;
 use App\Http\Controllers\Admin\StrukturController;
+use App\Http\Controllers\Admin\UserManagementController;
 use App\Http\Controllers\Admin\WargaController as AdminWargaController;
 use App\Http\Controllers\PublicController;
 use App\Http\Controllers\Warga\DashboardController as WargaDashboardController;
@@ -43,6 +45,14 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
 
     // Dashboard
     Route::get('/dashboard', [AdminDashboardController::class, 'index'])->name('dashboard');
+
+    // Admin Profile
+    Route::get('/profile',          [AdminProfileController::class, 'show'])->name('profile');
+    Route::put('/profile',          [AdminProfileController::class, 'update'])->name('profile.update');
+    Route::put('/profile/password', [AdminProfileController::class, 'updatePassword'])->name('profile.password');
+
+    // User Management
+    Route::resource('users', UserManagementController::class)->except(['show']);
 
     // Module B: Data Kependudukan — Kartu Keluarga
     Route::resource('kk', KartuKeluargaController::class)->except(['show']);

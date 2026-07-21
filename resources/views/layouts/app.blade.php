@@ -363,6 +363,16 @@
            class="nav-link {{ request()->routeIs('admin.settings.struktur*') ? 'active' : '' }}">
             <i class="bi bi-diagram-3"></i> Struktur Organisasi
         </a>
+
+        <div class="nav-section-label">Akun</div>
+        <a href="{{ route('admin.users.index') }}"
+           class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
+            <i class="bi bi-people"></i> Manajemen User
+        </a>
+        <a href="{{ route('admin.profile') }}"
+           class="nav-link {{ request()->routeIs('admin.profile*') ? 'active' : '' }}">
+            <i class="bi bi-person-gear"></i> Profil Saya
+        </a>
     @else
         <div class="nav-section-label">Menu Utama</div>
         <a href="{{ route('warga.dashboard') }}"
