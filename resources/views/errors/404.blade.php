@@ -10,7 +10,7 @@
         * { font-family: 'Inter', sans-serif; margin: 0; padding: 0; box-sizing: border-box; }
         body {
             min-height: 100vh;
-            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 40%, #388e3c 70%, #1a4a1e 100%);
+            background: linear-gradient(135deg, #070f1e 0%, #0b192c 40%, #1e3a8a 70%, #0f172a 100%);
             display: flex; align-items: center; justify-content: center;
             overflow: hidden; position: relative;
         }
@@ -37,7 +37,7 @@
             text-align: center;
             max-width: 480px;
             width: 90%;
-            box-shadow: 0 32px 80px rgba(0,0,0,.3);
+            box-shadow: 0 32px 80px rgba(0,0,0,.4);
             position: relative; z-index: 10;
             animation: card-in .6s cubic-bezier(.25,.46,.45,.94);
         }
@@ -48,7 +48,7 @@
 
         .error-number {
             font-size: 6rem; font-weight: 900; line-height: 1;
-            background: linear-gradient(135deg, #1b5e20, #43a047);
+            background: linear-gradient(135deg, #0b192c, #2563eb);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -57,44 +57,44 @@
         }
         .error-icon {
             width: 80px; height: 80px;
-            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
             border-radius: 24px;
             display: flex; align-items: center; justify-content: center;
             font-size: 2.5rem;
             margin: 0 auto 1.5rem;
-            box-shadow: 0 8px 24px rgba(46,125,50,.2);
+            box-shadow: 0 8px 24px rgba(30,58,138,.2);
         }
-        h1 { font-size: 1.5rem; font-weight: 800; color: #1a2e1a; margin-bottom: .6rem; }
-        p  { color: #6b7280; font-size: .9rem; line-height: 1.7; margin-bottom: 2rem; }
+        h1 { font-size: 1.5rem; font-weight: 800; color: #0b192c; margin-bottom: .6rem; }
+        p  { color: #64748b; font-size: .9rem; line-height: 1.7; margin-bottom: 2rem; }
 
         .btn-home {
             display: inline-flex; align-items: center; gap: .5rem;
-            background: linear-gradient(135deg, #1b5e20, #2e7d32);
+            background: linear-gradient(135deg, #0b192c, #1e3a8a);
             color: #fff; text-decoration: none;
             padding: .8rem 2rem; border-radius: 12px;
             font-weight: 700; font-size: .95rem;
             transition: all .2s;
-            box-shadow: 0 4px 16px rgba(46,125,50,.35);
+            box-shadow: 0 4px 16px rgba(11,25,44,.35);
         }
         .btn-home:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(46,125,50,.45);
+            box-shadow: 0 8px 24px rgba(11,25,44,.45);
             color: #fff;
         }
         .btn-back {
             display: inline-flex; align-items: center; gap: .5rem;
-            background: #f8faf8; color: #2e7d32; text-decoration: none;
+            background: #f8fafc; color: #1e3a8a; text-decoration: none;
             padding: .75rem 1.5rem; border-radius: 12px;
             font-weight: 600; font-size: .9rem;
             transition: all .2s;
-            border: 1.5px solid #c8e6c9;
+            border: 1.5px solid #bfdbfe;
             margin-left: .75rem;
         }
-        .btn-back:hover { background: #e8f5e9; color: #1b5e20; }
+        .btn-back:hover { background: #eff6ff; color: #0b192c; }
 
         .village-badge {
             display: inline-flex; align-items: center; gap: .5rem;
-            background: #e8f5e9; color: #2e7d32;
+            background: #eff6ff; color: #1e3a8a;
             border-radius: 100px; padding: .4rem 1rem;
             font-size: .78rem; font-weight: 700;
             margin-bottom: 1.25rem;
@@ -108,7 +108,7 @@
 
     <div class="error-card">
         <div class="village-badge">
-            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 32px; width: auto; object-fit: contain;" class="me-2"> Desa Dosan
+            <img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 32px; width: auto; object-fit: contain;" class="me-2"> Desa Dosan
         </div>
         <div class="error-icon">🗺️</div>
         <div class="error-number">404</div>

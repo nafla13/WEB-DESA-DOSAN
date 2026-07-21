@@ -19,7 +19,7 @@
         /* ── Left Panel ── */
         .panel-left {
             flex: 1;
-            background: linear-gradient(145deg, #1b5e20 0%, #2e7d32 40%, #43a047 75%, #66bb6a 100%);
+            background: linear-gradient(145deg, #070f1e 0%, #0b192c 40%, #1e3a8a 75%, #0f172a 100%);
             display: flex; flex-direction: column;
             align-items: center; justify-content: center;
             padding: 3rem 2.5rem;
@@ -31,7 +31,7 @@
             position: absolute; inset: 0;
             background:
                 radial-gradient(ellipse at 20% 20%, rgba(255,255,255,.08) 0%, transparent 60%),
-                radial-gradient(ellipse at 80% 80%, rgba(0,0,0,.15) 0%, transparent 50%);
+                radial-gradient(ellipse at 80% 80%, rgba(0,0,0,.2) 0%, transparent 50%);
         }
         .panel-left::after {
             content: '';
@@ -51,7 +51,7 @@
             margin: 0 auto 1.5rem;
             border: 1px solid rgba(255,255,255,.25);
             backdrop-filter: blur(8px);
-            box-shadow: 0 8px 32px rgba(0,0,0,.2);
+            box-shadow: 0 8px 32px rgba(0,0,0,.3);
         }
         .panel-left h1 {
             font-size: 1.9rem; font-weight: 900; color: #fff;
@@ -82,7 +82,7 @@
         /* ── Right Panel ── */
         .panel-right {
             width: 480px; flex-shrink: 0;
-            background: #f8fafc;
+            background: #ffffff;
             display: flex; flex-direction: column;
             align-items: center; justify-content: center;
             padding: 3rem 2.5rem;
@@ -90,42 +90,43 @@
         .login-card {
             width: 100%; max-width: 380px;
         }
-        .login-card h2 { font-size: 1.5rem; font-weight: 800; color: #111827; margin-bottom: .25rem; }
-        .login-card p { color: #6b7280; font-size: .875rem; margin-bottom: 2rem; }
+        .login-card h2 { font-size: 1.5rem; font-weight: 800; color: #0b192c; margin-bottom: .25rem; }
+        .login-card p { color: #64748b; font-size: .875rem; margin-bottom: 2rem; }
 
-        .form-label { font-weight: 600; font-size: .82rem; color: #374151; }
+        .form-label { font-weight: 600; font-size: .82rem; color: #334155; }
         .form-control {
             border-radius: 10px;
-            border: 1.5px solid #e5e7eb;
+            border: 1.5px solid #e2e8f0;
             padding: .65rem 1rem;
             font-size: .9rem;
             transition: border-color .2s, box-shadow .2s;
         }
         .form-control:focus {
-            border-color: #2e7d32;
-            box-shadow: 0 0 0 3px rgba(46,125,50,.12);
+            border-color: #1e3a8a;
+            box-shadow: 0 0 0 3px rgba(30,58,138,.15);
             outline: none;
         }
         .input-group-text {
-            background: #f9fafb;
-            border-color: #e5e7eb;
+            background: #f8fafc;
+            border-color: #e2e8f0;
             border-radius: 10px 0 0 10px;
-            color: #9ca3af;
+            color: #94a3b8;
         }
         .input-group .form-control { border-radius: 0 10px 10px 0; }
 
         .btn-login {
-            background: linear-gradient(135deg, #2e7d32, #43a047);
+            background: linear-gradient(135deg, #0b192c, #1e3a8a);
             color: #fff; border: none;
             border-radius: 10px; width: 100%;
             padding: .75rem; font-size: .95rem; font-weight: 700;
             transition: all .2s; letter-spacing: .3px;
-            box-shadow: 0 4px 15px rgba(46,125,50,.3);
+            box-shadow: 0 4px 15px rgba(11,25,44,.3);
         }
         .btn-login:hover {
-            background: linear-gradient(135deg, #1b5e20, #2e7d32);
+            background: linear-gradient(135deg, #070f1e, #0b192c);
             transform: translateY(-1px);
-            box-shadow: 0 8px 24px rgba(46,125,50,.4);
+            box-shadow: 0 8px 24px rgba(11,25,44,.4);
+            color: #fff;
         }
         .btn-login:active { transform: translateY(0); }
 
@@ -177,7 +178,7 @@
     {{-- Left Panel --}}
     <div class="panel-left d-none d-md-flex">
         <div class="inner">
-            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 70px; width: auto; object-fit: contain; margin-bottom: 1rem;">
+            <img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 70px; width: auto; object-fit: contain; margin-bottom: 1rem;">
             <div class="village-title">Desa Dosan</div>
             <div class="village-sub">Kecamatan Pusako · Kabupaten Siak · Riau</div>
             <h1>Sistem Informasi<br>Desa Digital</h1>
@@ -198,7 +199,7 @@
     <div class="panel-right">
         <div class="login-card">
             <div class="text-center mb-4 d-md-none">
-                <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 54px; width: auto; object-fit: contain; margin-bottom: .5rem;">
+                <img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 54px; width: auto; object-fit: contain; margin-bottom: .5rem;">
             </div>
             <h2>Selamat Datang</h2>
             <p>Masuk ke portal Sistem Informasi Desa Dosan</p>

@@ -17,24 +17,24 @@
 
     <style>
         :root {
-            --g1: #1b5e20;
-            --g2: #2e7d32;
-            --g3: #388e3c;
-            --g4: #43a047;
-            --g5: #66bb6a;
+            --navy-dark: #0b192c;
+            --navy-main: #1e3a8a;
+            --navy-accent: #2563eb;
+            --navy-light: #eff6ff;
+            --navy-pale:  #f8fafc;
         }
         * { font-family: 'Inter', sans-serif; box-sizing: border-box; }
-        body { background: #f5f5f5; margin: 0; }
+        body { background: #f8fafc; margin: 0; }
 
         /* ── Navbar (konsisten dengan index) ── */
         .top-bar {
-            background: var(--g1);
+            background: #070f1e;
             padding: .3rem 0;
             font-size: .75rem;
             color: rgba(255,255,255,.7);
         }
         .main-nav {
-            background: var(--g2);
+            background: #0b192c;
             position: sticky; top: 0; z-index: 1000;
             box-shadow: 0 2px 12px rgba(0,0,0,.3);
         }
@@ -47,14 +47,14 @@
             border-bottom: 2px solid transparent;
             transition: all .2s;
         }
-        .main-nav .nav-link:hover { color: #fff !important; border-bottom-color: #a5d6a7; }
+        .main-nav .nav-link:hover { color: #fff !important; border-bottom-color: #60a5fa; }
         .btn-nav-masuk {
-            background: #fff; color: var(--g2) !important;
+            background: #fff; color: #0b192c !important;
             border-radius: 6px; font-weight: 700 !important;
             padding: .4rem 1.1rem !important; font-size: .85rem !important;
             border-bottom: none !important; transition: background .2s;
         }
-        .btn-nav-masuk:hover { background: #e8f5e9 !important; }
+        .btn-nav-masuk:hover { background: #eff6ff !important; }
         .navbar-toggler { border-color: rgba(255,255,255,.4); }
         .navbar-toggler-icon { filter: brightness(0) invert(1); }
         .nav-brand-logo {
@@ -67,7 +67,7 @@
 
         /* ── Article Header ── */
         .article-header {
-            background: linear-gradient(135deg, var(--g1) 0%, var(--g2) 60%, var(--g3) 100%);
+            background: linear-gradient(135deg, #070f1e 0%, #0b192c 60%, #1e3a8a 100%);
             padding: 4rem 0 3rem;
             color: #fff;
             position: relative;
@@ -80,8 +80,8 @@
         }
         .article-category-badge {
             display: inline-block;
-            background: rgba(165,214,167,.25);
-            color: #a5d6a7;
+            background: rgba(96,165,250,.25);
+            color: #93c5fd;
             font-size: .75rem; font-weight: 700;
             padding: .3rem .9rem; border-radius: 100px;
             letter-spacing: .5px; text-transform: uppercase;
@@ -93,7 +93,7 @@
             text-shadow: 0 2px 8px rgba(0,0,0,.2);
         }
         .article-meta { font-size: .85rem; color: rgba(255,255,255,.75); }
-        .article-meta i { color: #a5d6a7; }
+        .article-meta i { color: #60a5fa; }
 
         /* ── Thumbnail ── */
         .thumbnail-wrapper {
@@ -202,7 +202,7 @@
 <nav class="main-nav navbar navbar-expand-lg">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-3" href="{{ route('home') }}">
-            <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain;">
+            <img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain;">
             <div>
                 <div class="brand-text">Desa Dosan</div>
                 <div class="brand-sub">Kec. Pusako · Kab. Siak</div>
@@ -339,7 +339,7 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-lg-4">
-                <h5><img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 28px; width: auto; object-fit: contain;" class="me-2">Desa Dosan</h5>
+                <h5><img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 28px; width: auto; object-fit: contain;" class="me-2">Desa Dosan</h5>
                 <p style="font-size:.875rem;">Portal resmi Pemerintah Desa Dosan, Kecamatan Pusako, Kabupaten Siak, Provinsi Riau.</p>
             </div>
             <div class="col-lg-4">

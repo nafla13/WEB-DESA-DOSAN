@@ -25,7 +25,7 @@
     <div class="container">
         <div class="text-center mb-5">
             <div class="d-inline-flex align-items-center gap-2 mb-2 px-3 py-1 rounded-pill"
-                 style="background:#e8f5e9;font-size:.78rem;color:#2e7d32;font-weight:700;">
+                 style="background:#eff6ff;font-size:.78rem;color:#1e3a8a;font-weight:700;">
                 <i class="bi bi-file-earmark-text"></i> Surat Keterangan
             </div>
             <h2 class="section-title">Jenis Surat yang Tersedia</h2>
@@ -106,16 +106,16 @@
                     <div class="col-sm-6 col-lg-3">
                         <div style="text-align:center;padding:1rem;">
                             <div style="width:52px;height:52px;border-radius:50%;
-                                        background:linear-gradient(135deg,#1b5e20,#43a047);
+                                        background:linear-gradient(135deg,#0b192c,#1e3a8a);
                                         display:flex;align-items:center;justify-content:center;
                                         margin:0 auto .85rem;
-                                        box-shadow:0 4px 14px rgba(46,125,50,.3);">
+                                        box-shadow:0 4px 14px rgba(11,25,44,.3);">
                                 <i class="bi {{ $step['icon'] }}" style="color:#fff;font-size:1.2rem;"></i>
                             </div>
                             <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;
-                                        letter-spacing:.5px;color:#9ca3af;margin-bottom:.25rem;">Langkah {{ $step['num'] }}</div>
-                            <div style="font-weight:700;color:#1a2e1a;font-size:.9rem;margin-bottom:.4rem;">{{ $step['title'] }}</div>
-                            <div style="font-size:.8rem;color:#6b7280;line-height:1.6;">{{ $step['desc'] }}</div>
+                                        letter-spacing:.5px;color:#94a3b8;margin-bottom:.25rem;">Langkah {{ $step['num'] }}</div>
+                            <div style="font-weight:700;color:#0b192c;font-size:.9rem;margin-bottom:.4rem;">{{ $step['title'] }}</div>
+                            <div style="font-size:.8rem;color:#64748b;line-height:1.6;">{{ $step['desc'] }}</div>
                         </div>
                     </div>
                     @endforeach
@@ -127,15 +127,15 @@
         <div class="row g-3">
             <div class="col-md-6">
                 <div class="content-card h-100 d-flex align-items-center gap-4 p-4"
-                     style="border-left:4px solid #2e7d32;">
+                     style="border-left:4px solid #1e3a8a;">
                     <div style="font-size:2.5rem;flex-shrink:0;">💻</div>
                     <div>
-                        <div style="font-weight:800;font-size:1rem;color:#1a2e1a;margin-bottom:.35rem;">Ajukan Secara Online</div>
-                        <div style="font-size:.83rem;color:#6b7280;margin-bottom:.85rem;line-height:1.6;">
+                        <div style="font-weight:800;font-size:1rem;color:#0b192c;margin-bottom:.35rem;">Ajukan Secara Online</div>
+                        <div style="font-size:.83rem;color:#64748b;margin-bottom:.85rem;line-height:1.6;">
                             Masuk ke portal warga dan ajukan surat keterangan kapan saja, dari mana saja.
                         </div>
                         <a href="{{ route('login') }}"
-                           style="background:linear-gradient(135deg,#1b5e20,#2e7d32);color:#fff;
+                           style="background:linear-gradient(135deg,#0b192c,#1e3a8a);color:#fff;
                                   padding:.55rem 1.25rem;border-radius:8px;font-weight:700;
                                   font-size:.85rem;text-decoration:none;display:inline-block;">
                             <i class="bi bi-box-arrow-in-right me-1"></i>Masuk ke Portal
@@ -148,11 +148,11 @@
                      style="border-left:4px solid #f59e0b;">
                     <div style="font-size:2.5rem;flex-shrink:0;">🏢</div>
                     <div>
-                        <div style="font-weight:800;font-size:1rem;color:#1a2e1a;margin-bottom:.35rem;">Datang Langsung</div>
-                        <div style="font-size:.83rem;color:#6b7280;line-height:1.6;">
-                            <div class="mb-1"><i class="bi bi-geo-alt text-success me-1"></i>Kantor Desa Dosan, Kec. Pusako</div>
-                            <div class="mb-1"><i class="bi bi-clock text-success me-1"></i>Senin–Jumat, 08.00–15.00 WIB</div>
-                            <div><i class="bi bi-telephone text-success me-1"></i>(0761) 123-456</div>
+                        <div style="font-weight:800;font-size:1rem;color:#0b192c;margin-bottom:.35rem;">Datang Langsung</div>
+                        <div style="font-size:.83rem;color:#64748b;line-height:1.6;">
+                            <div class="mb-1"><i class="bi bi-geo-alt text-primary me-1"></i>Kantor Desa Dosan, Kec. Pusako</div>
+                            <div class="mb-1"><i class="bi bi-clock text-primary me-1"></i>Senin–Jumat, 08.00–15.00 WIB</div>
+                            <div><i class="bi bi-telephone text-primary me-1"></i>(0761) 123-456</div>
                         </div>
                     </div>
                 </div>

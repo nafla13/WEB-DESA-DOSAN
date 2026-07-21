@@ -15,22 +15,22 @@
 
     <style>
         :root {
-            --primary:       #2e7d32;
-            --primary-light: #43a047;
-            --primary-dark:  #1b5e20;
+            --primary:       #1e3a8a;
+            --primary-light: #2563eb;
+            --primary-dark:  #0b192c;
             --accent:        #f59e0b;
             --sidebar-width: 260px;
         }
         * { font-family: 'Inter', sans-serif; }
-        body { background: #eef2ee; min-height: 100vh; }
+        body { background: #f8fafc; min-height: 100vh; }
 
         /* ── Sidebar ── */
         .sidebar {
             position: fixed; top: 0; left: 0;
             width: var(--sidebar-width); height: 100vh;
-            background: linear-gradient(160deg, #1a4a1e 0%, #2e7d32 45%, #388e3c 75%, #2d6e31 100%);
+            background: linear-gradient(160deg, #070f1e 0%, #0b192c 45%, #1e3a8a 80%, #0f172a 100%);
             z-index: 1000; overflow-y: auto; transition: transform .3s ease;
-            box-shadow: 4px 0 24px rgba(0,0,0,.18);
+            box-shadow: 4px 0 24px rgba(0,0,0,.25);
         }
         /* Subtle pattern overlay */
         .sidebar::before {
@@ -75,9 +75,9 @@
             transform: translateX(2px);
         }
         .sidebar .nav-link.active {
-            background: linear-gradient(90deg, rgba(255,255,255,.2), rgba(255,255,255,.08));
+            background: linear-gradient(90deg, rgba(37,99,235,.35), rgba(255,255,255,.08));
             color: #fff; font-weight: 600;
-            border-left: 3px solid #a5d6a7;
+            border-left: 3px solid #60a5fa;
             box-shadow: inset 0 1px 0 rgba(255,255,255,.1);
         }
         .sidebar .nav-link i { font-size: 1rem; width: 20px; text-align: center; }
@@ -109,11 +109,11 @@
             backdrop-filter: blur(12px);
             padding: .65rem 1.5rem;
             display: flex; align-items: center; justify-content: space-between;
-            border-bottom: 1px solid #e9ede9;
+            border-bottom: 1px solid #e2e8f0;
             position: sticky; top: 0; z-index: 100;
             box-shadow: 0 2px 8px rgba(0,0,0,.06);
         }
-        .topbar-title { font-size: 1rem; font-weight: 700; color: #1a2e1a; }
+        .topbar-title { font-size: 1rem; font-weight: 700; color: #0b192c; }
         .page-content { padding: 1.5rem; flex: 1; }
 
         /* Avatar inisial */
@@ -123,7 +123,8 @@
             display: flex; align-items: center; justify-content: center;
             font-size: .8rem; font-weight: 700; color: #fff;
             flex-shrink: 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,.2);
+            background: linear-gradient(135deg, #0b192c, #1e3a8a);
+            box-shadow: 0 2px 8px rgba(11,25,44,.25);
         }
 
         /* ── Gradient Stat Cards ── */
@@ -139,28 +140,28 @@
             display: flex; align-items: center; justify-content: center;
             font-size: 1.4rem; margin-bottom: .75rem;
         }
-        .stat-card .stat-value { font-size: 1.75rem; font-weight: 900; color: #111827; line-height: 1; }
-        .stat-card .stat-label { font-size: .8rem; color: #6b7280; margin-top: .3rem; font-weight: 500; }
+        .stat-card .stat-value { font-size: 1.75rem; font-weight: 900; color: #0f172a; line-height: 1; }
+        .stat-card .stat-label { font-size: .8rem; color: #64748b; margin-top: .3rem; font-weight: 500; }
 
         /* Gradient stat cards variants */
         .stat-card-green {
-            background: linear-gradient(135deg, #2e7d32 0%, #43a047 100%);
+            background: linear-gradient(135deg, #0b192c 0%, #1e3a8a 100%);
             color: #fff;
         }
         .stat-card-green .stat-value, .stat-card-green .stat-label { color: #fff; }
-        .stat-card-green .stat-label { opacity: .8; }
+        .stat-card-green .stat-label { opacity: .85; }
         .stat-card-blue {
-            background: linear-gradient(135deg, #1565c0 0%, #1976d2 100%);
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
             color: #fff;
         }
         .stat-card-blue .stat-value, .stat-card-blue .stat-label { color: #fff; }
-        .stat-card-blue .stat-label { opacity: .8; }
+        .stat-card-blue .stat-label { opacity: .85; }
         .stat-card-amber {
-            background: linear-gradient(135deg, #e65100 0%, #f57c00 100%);
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
             color: #fff;
         }
         .stat-card-amber .stat-value, .stat-card-amber .stat-label { color: #fff; }
-        .stat-card-amber .stat-label { opacity: .8; }
+        .stat-card-amber .stat-label { opacity: .85; }
 
         /* ── Table ── */
         .table-card {
@@ -169,17 +170,17 @@
         }
         .table-card .table { margin-bottom: 0; font-size: .875rem; }
         .table-card .table th {
-            background: #f8faf8; color: #6b7280;
+            background: #f8fafc; color: #64748b;
             font-size: .72rem; font-weight: 700;
             text-transform: uppercase; letter-spacing: .6px;
-            padding: .75rem 1rem; border-bottom: 1px solid #e9ede9;
+            padding: .75rem 1rem; border-bottom: 1px solid #e2e8f0;
         }
         .table-card .table td {
             padding: .75rem 1rem; vertical-align: middle;
-            border-bottom: 1px solid #f0f4f0; color: #374151;
+            border-bottom: 1px solid #f1f5f9; color: #334155;
             transition: background .15s;
         }
-        .table-card .table tbody tr:hover td { background: #f8faf8; }
+        .table-card .table tbody tr:hover td { background: #f8fafc; }
 
         /* Row highlight for Menunggu status */
         .table-card .table tbody tr.row-menunggu td { background: #fffbeb; }
@@ -187,17 +188,17 @@
 
         /* ── Forms ── */
         .form-card { background: #fff; border-radius: 16px; padding: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,.07); }
-        .form-label { font-weight: 500; font-size: .875rem; color: #374151; }
+        .form-label { font-weight: 500; font-size: .875rem; color: #334155; }
         .form-control, .form-select {
-            border-radius: 8px; border: 1.5px solid #e5e7eb;
+            border-radius: 8px; border: 1.5px solid #e2e8f0;
             font-size: .9rem; transition: border-color .2s;
         }
         .form-control:focus, .form-select:focus {
             border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(46,125,50,.15);
+            box-shadow: 0 0 0 3px rgba(30,58,138,.15);
         }
         /* Textarea char counter */
-        .char-counter { font-size: .75rem; color: #9ca3af; text-align: right; margin-top: .25rem; }
+        .char-counter { font-size: .75rem; color: #94a3b8; text-align: right; margin-top: .25rem; }
         .char-counter.near-limit { color: #f59e0b; }
         .char-counter.at-limit { color: #ef4444; }
 
@@ -216,12 +217,12 @@
         }
         .empty-state-icon {
             width: 80px; height: 80px; border-radius: 20px;
-            background: #f3f4f6;
+            background: #f1f5f9;
             display: flex; align-items: center; justify-content: center;
-            font-size: 2rem; margin: 0 auto 1rem; color: #d1d5db;
+            font-size: 2rem; margin: 0 auto 1rem; color: #cbd5e1;
         }
-        .empty-state h6 { font-weight: 600; color: #374151; margin-bottom: .4rem; }
-        .empty-state p { color: #9ca3af; font-size: .875rem; }
+        .empty-state h6 { font-weight: 600; color: #334155; margin-bottom: .4rem; }
+        .empty-state p { color: #94a3b8; font-size: .875rem; }
 
         /* Notification Dropdown Styling */
         .notification-dropdown {
@@ -231,40 +232,40 @@
             border-radius: 12px;
             padding: 0;
             overflow: hidden;
-            border: 1px solid #e9ede9;
+            border: 1px solid #e2e8f0;
         }
         .notification-header {
-            background: #f8faf8;
+            background: #f8fafc;
             padding: 12px 16px;
-            border-bottom: 1px solid #e9ede9;
+            border-bottom: 1px solid #e2e8f0;
             font-weight: 700;
             font-size: 0.85rem;
-            color: #1a2e1a;
+            color: #0b192c;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
         .notification-item {
             padding: 12px 16px;
-            border-bottom: 1px solid #f0f4f0;
+            border-bottom: 1px solid #f1f5f9;
             transition: background 0.2s;
             display: block;
             text-decoration: none;
             color: inherit;
         }
         .notification-item:hover {
-            background: #f4f8f4;
+            background: #eff6ff;
             color: inherit;
         }
         .notification-item-title {
             font-weight: 650;
             font-size: 0.82rem;
-            color: #111827;
+            color: #0f172a;
             margin-bottom: 2px;
         }
         .notification-item-desc {
             font-size: 0.75rem;
-            color: #4b5563;
+            color: #475569;
             line-height: 1.4;
             display: -webkit-box;
             -webkit-line-clamp: 2;
@@ -273,7 +274,7 @@
         }
         .notification-item-time {
             font-size: 0.68rem;
-            color: #9ca3af;
+            color: #94a3b8;
             margin-top: 4px;
             text-align: right;
         }
@@ -306,7 +307,7 @@
 
 <nav class="sidebar" id="sidebar">
     <div class="sidebar-brand">
-        <img src="{{ asset('img/logo-dosan.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain; margin-bottom: 4px;">
+        <img src="{{ asset('img/logo-inti.png') }}" alt="Logo Desa Dosan" style="height: 42px; width: auto; object-fit: contain; margin-bottom: 4px;">
         <div class="village-name">Desa Dosan</div>
         <div class="village-sub">Kec. Pusako, Kab. Siak</div>
     </div>

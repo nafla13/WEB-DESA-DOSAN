@@ -6,7 +6,7 @@
 
 {{-- Welcome Banner Glassmorphism --}}
 <div class="mb-4 rounded-4 overflow-hidden position-relative"
-     style="background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 50%, #43a047 100%);
+     style="background: linear-gradient(135deg, #070f1e 0%, #0b192c 50%, #1e3a8a 100%);
             min-height: 140px; padding: 2rem;">
     {{-- Decoration circles --}}
     <div style="position:absolute;width:200px;height:200px;border-radius:50%;

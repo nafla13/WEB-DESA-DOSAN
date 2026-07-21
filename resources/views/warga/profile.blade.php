@@ -11,7 +11,7 @@
         <div class="form-card p-0 overflow-hidden mb-3">
             {{-- Gradient Header --}}
             <div class="text-center py-4 px-3 position-relative"
-                 style="background: linear-gradient(135deg, #1b5e20, #2e7d32, #43a047);">
+                 style="background: linear-gradient(135deg, #070f1e, #0b192c, #1e3a8a);">
                 <div style="position:absolute;width:150px;height:150px;border-radius:50%;
                             background:rgba(255,255,255,.05);top:-40px;right:-20px;"></div>
                 {{-- Avatar --}}

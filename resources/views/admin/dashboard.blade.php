@@ -15,7 +15,7 @@
 <div class="row g-3 mb-4">
     <div class="col-6 col-md-4 col-xl-2">
         <div class="stat-card">
-            <div class="icon-box" style="background: rgba(46,125,50,.1); color: #2e7d32;">
+            <div class="icon-box" style="background: rgba(30,58,138,.1); color: #1e3a8a;">
                 <i class="bi bi-people-fill"></i>
             </div>
             <div class="stat-value">{{ number_format($stats['total_warga']) }}</div>

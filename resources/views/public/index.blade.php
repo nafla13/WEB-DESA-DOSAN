@@ -5,7 +5,7 @@
 @section('content')
 
 {{-- ══ HERO ══ --}}
-<section style="background: linear-gradient(145deg, #1b5e20 0%, #2e7d32 50%, #388e3c 85%, #43a047 100%);
+<section style="background: linear-gradient(145deg, #070f1e 0%, #0b192c 50%, #1e3a8a 85%, #0f172a 100%);
                 min-height: 72vh; display: flex; align-items: center; position: relative; overflow: hidden;">
     {{-- Dekorasi --}}
     <div style="position:absolute;width:500px;height:500px;border-radius:50%;
@@ -18,12 +18,12 @@
             <div class="col-lg-7">
                 <div class="mb-3 d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill"
                      style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:.8rem;color:rgba(255,255,255,.85);">
-                    <span style="width:7px;height:7px;background:#a5d6a7;border-radius:50%;"></span>
+                    <span style="width:7px;height:7px;background:#60a5fa;border-radius:50%;"></span>
                     Pemerintah Desa Dosan — Kec. Pusako, Kab. Siak
                 </div>
                 <h1 style="font-size:clamp(2rem,5vw,3.2rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:1rem;">
                     Portal Layanan<br>
-                    <span style="color:#a5d6a7;">Digital Desa</span><br>
+                    <span style="color:#60a5fa;">Digital Desa</span><br>
                     Dosan
                 </h1>
                 <p style="color:rgba(255,255,255,.78);font-size:1.05rem;line-height:1.8;max-width:520px;margin-bottom:2rem;">
@@ -31,7 +31,7 @@
                 </p>
                 <div class="d-flex flex-wrap gap-3">
                     <a href="{{ route('publik.layanan') }}"
-                       style="background:#fff;color:#1b5e20;padding:.75rem 1.75rem;border-radius:10px;
+                       style="background:#fff;color:#0b192c;padding:.75rem 1.75rem;border-radius:10px;
                               font-weight:700;font-size:.95rem;text-decoration:none;
                               box-shadow:0 4px 16px rgba(0,0,0,.2);transition:all .2s;"
                        onmouseover="this.style.transform='translateY(-2px)'"
@@ -83,7 +83,7 @@
     <div class="container">
         <div class="text-center mb-4">
             <div class="d-inline-flex align-items-center gap-2 mb-2 px-3 py-1 rounded-pill"
-                 style="background:#e8f5e9;font-size:.78rem;color:#2e7d32;font-weight:700;">
+                 style="background:#eff6ff;font-size:.78rem;color:#1e3a8a;font-weight:700;">
                 <i class="bi bi-lightning-fill"></i> Akses Cepat
             </div>
             <h2 class="section-title">Layanan Utama</h2>
@@ -92,10 +92,10 @@
         <div class="row g-3 justify-content-center">
             @php
                 $quickLinks = [
-                    ['icon' => '📄', 'label' => 'Pengajuan Surat',  'desc' => 'SKTM, Domisili, Pengantar', 'url' => route('publik.layanan'), 'color' => '#e8f5e9', 'border' => '#2e7d32'],
-                    ['icon' => '📰', 'label' => 'Berita Desa',       'desc' => 'Informasi terkini',          'url' => route('publik.berita'),  'color' => '#dbeafe', 'border' => '#3b82f6'],
+                    ['icon' => '📄', 'label' => 'Pengajuan Surat',  'desc' => 'SKTM, Domisili, Pengantar', 'url' => route('publik.layanan'), 'color' => '#eff6ff', 'border' => '#1e3a8a'],
+                    ['icon' => '📰', 'label' => 'Berita Desa',       'desc' => 'Informasi terkini',          'url' => route('publik.berita'),  'color' => '#f0f9ff', 'border' => '#0284c7'],
                     ['icon' => '🏛️', 'label' => 'Profil Desa',       'desc' => 'Sejarah & pemerintahan',    'url' => route('publik.profil'),  'color' => '#fef3c7', 'border' => '#f59e0b'],
-                    ['icon' => '👤', 'label' => 'Portal Warga',      'desc' => 'Login & pantau surat',       'url' => route('login'),          'color' => '#ede9fe', 'border' => '#8b5cf6'],
+                    ['icon' => '👤', 'label' => 'Portal Warga',      'desc' => 'Login & pantau surat',       'url' => route('login'),          'color' => '#f3e8ff', 'border' => '#9333ea'],
                 ];
             @endphp
             @foreach($quickLinks as $q)
@@ -104,11 +104,11 @@
                     <div style="background:{{ $q['color'] }};border-radius:16px;padding:1.5rem 1rem;
                                 text-align:center;border:2px solid transparent;
                                 transition:all .2s;height:100%;"
-                         onmouseover="this.style.borderColor='{{ $q['border'] }}';this.style.transform='translateY(-4px)';this.style.boxShadow='0 10px 24px rgba(0,0,0,.1)'"
+                         onmouseover="this.style.borderColor='{{ $q['border'] }}';this.style.transform='translateY(-4px)';this.style.boxShadow='0 10px 24px rgba(11,25,44,.1)'"
                          onmouseout="this.style.borderColor='transparent';this.style.transform='';this.style.boxShadow=''">
                         <div style="font-size:2rem;margin-bottom:.6rem;">{{ $q['icon'] }}</div>
-                        <div style="font-weight:700;font-size:.88rem;color:#1a2e1a;margin-bottom:.25rem;">{{ $q['label'] }}</div>
-                        <div style="font-size:.75rem;color:#6b7280;">{{ $q['desc'] }}</div>
+                        <div style="font-weight:700;font-size:.88rem;color:#0b192c;margin-bottom:.25rem;">{{ $q['label'] }}</div>
+                        <div style="font-size:.75rem;color:#64748b;">{{ $q['desc'] }}</div>
                     </div>
                 </a>
             </div>
@@ -119,19 +119,19 @@
 
 {{-- ══ BERITA TERBARU ══ --}}
 @if($latestBerita->isNotEmpty())
-<section class="section" style="background:#f5f7f5;">
+<section class="section" style="background:#f8fafc;">
     <div class="container">
         <div class="d-flex align-items-end justify-content-between mb-4">
             <div>
                 <div class="d-inline-flex align-items-center gap-2 mb-2 px-3 py-1 rounded-pill"
-                     style="background:#e8f5e9;font-size:.78rem;color:#2e7d32;font-weight:700;">
+                     style="background:#eff6ff;font-size:.78rem;color:#1e3a8a;font-weight:700;">
                     <i class="bi bi-newspaper"></i> Terkini
                 </div>
                 <h2 class="section-title mb-1">Berita Desa</h2>
                 <div class="section-underline mb-0"></div>
             </div>
             <a href="{{ route('publik.berita') }}"
-               style="font-size:.85rem;color:#2e7d32;font-weight:700;text-decoration:none;
+               style="font-size:.85rem;color:#1e3a8a;font-weight:700;text-decoration:none;
                       display:flex;align-items:center;gap:.3rem;white-space:nowrap;">
                 Semua Berita <i class="bi bi-arrow-right"></i>
             </a>
@@ -167,7 +167,7 @@
 @endif
 
 {{-- ══ CTA WARGA ══ --}}
-<section style="background: linear-gradient(135deg, #1b5e20, #2e7d32); padding: 3.5rem 0;">
+<section style="background: linear-gradient(135deg, #070f1e, #0b192c, #1e3a8a); padding: 3.5rem 0;">
     <div class="container text-center">
         <div style="font-size:2.5rem;margin-bottom:1rem;">🪪</div>
         <h2 style="font-size:1.6rem;font-weight:900;color:#fff;margin-bottom:.75rem;">
@@ -178,7 +178,7 @@
         </p>
         <div class="d-flex gap-3 justify-content-center flex-wrap">
             <a href="{{ route('login') }}"
-               style="background:#fff;color:#1b5e20;padding:.75rem 2rem;border-radius:10px;
+               style="background:#fff;color:#0b192c;padding:.75rem 2rem;border-radius:10px;
                       font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.2);">
                 <i class="bi bi-box-arrow-in-right me-2"></i>Masuk Sekarang
             </a>

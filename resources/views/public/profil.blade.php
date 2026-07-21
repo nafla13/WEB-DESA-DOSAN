@@ -30,10 +30,10 @@
                 {{-- Sejarah --}}
                 <div class="content-card mb-4">
                     <div class="d-flex align-items-center gap-3 px-4 py-3"
-                         style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
+                         style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
                                     border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">📜</div>
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Sejarah Desa</h2>
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">Sejarah Desa</h2>
                     </div>
                     <div class="p-4" style="font-size:.92rem;color:#374151;line-height:1.85;">
                         @if($sejarah)
@@ -59,18 +59,18 @@
                 {{-- Visi & Misi --}}
                 <div class="content-card mb-4">
                     <div class="d-flex align-items-center gap-3 px-4 py-3"
-                         style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
+                         style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
                                     border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">🎯</div>
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Visi & Misi</h2>
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">Visi & Misi</h2>
                     </div>
                     <div class="p-4">
                         {{-- Visi --}}
                         <div class="mb-4 p-3 rounded-3"
-                             style="background:linear-gradient(90deg,#e8f5e9,#f1f8f1);border-left:4px solid #2e7d32;">
+                             style="background:linear-gradient(90deg,#eff6ff,#f8fafc);border-left:4px solid #1e3a8a;">
                             <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;
-                                        color:#6b7280;margin-bottom:.4rem;">Visi</div>
-                            <div style="font-size:.97rem;font-weight:700;color:#1b5e20;line-height:1.6;">
+                                        color:#64748b;margin-bottom:.4rem;">Visi</div>
+                            <div style="font-size:.97rem;font-weight:700;color:#0b192c;line-height:1.6;">
                                 {{ $visi ?: '"Terwujudnya Desa Dosan yang Maju, Mandiri, Sejahtera, dan Berkeadilan Berlandaskan Nilai-Nilai Agama dan Budaya Melayu"' }}
                             </div>
                         </div>
@@ -108,10 +108,10 @@
                 {{-- Struktur Pemerintahan --}}
                 <div class="content-card">
                     <div class="d-flex align-items-center gap-3 px-4 py-3"
-                         style="border-bottom:2px solid #e8f5e9;background:#f8faf8;">
-                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);
+                         style="border-bottom:2px solid #eff6ff;background:#f8fafc;">
+                        <div style="width:36px;height:36px;background:linear-gradient(135deg,#eff6ff,#dbeafe);
                                     border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">🏛️</div>
-                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#1a2e1a;">Struktur Organisasi Pemerintah Kampung Dosan</h2>
+                        <h2 class="mb-0 fw-800" style="font-size:1rem;color:#0b192c;">Struktur Organisasi Pemerintah Kampung Dosan</h2>
                     </div>
                     <div class="p-4">
 
