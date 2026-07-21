@@ -40,8 +40,13 @@ COPY --from=node-builder /app/public/build /var/www/html/public/build
 # Configure Apache VirtualHost
 COPY apache-laravel.conf /etc/apache2/sites-available/000-default.conf
 
+# Configure Composer timeouts & options to prevent HTTP 504 timeouts
+ENV COMPOSER_HTTP_TIMEOUT=600
+ENV COMPOSER_MEMORY_LIMIT=-1
+
 # Install Composer Dependencies for Production
-RUN composer install --no-dev --optimize-autoloader --no-interaction
+RUN composer config -g process-timeout 600 && \
+    composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
 
 # Fix permissions
 RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cache \
