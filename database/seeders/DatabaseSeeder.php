@@ -200,7 +200,7 @@ class DatabaseSeeder extends Seeder
             ['nama' => 'BURHAN', 'jabatan' => 'Ketua RK 01', 'urutan' => 9],
             ['nama' => 'AFRIZON AZUAR', 'jabatan' => 'Ketua RT 01', 'urutan' => 10],
             ['nama' => 'DAHARI SIREGAR', 'jabatan' => 'Ketua RT 02', 'urutan' => 11],
-            ['nama' => 'SUBRANTAS', 'jabatan' => 'Kepala Dusun 02', 'urutan' => 12],
+            ['nama' => 'SUBRANTAS S', 'jabatan' => 'Kepala Dusun 02', 'urutan' => 12],
             ['nama' => 'ASRIL', 'jabatan' => 'Ketua RK 02', 'urutan' => 13],
             ['nama' => 'HERMAWAN', 'jabatan' => 'Ketua RT 03', 'urutan' => 14],
             ['nama' => 'NASR HERU S', 'jabatan' => 'Ketua RT 04', 'urutan' => 15],
